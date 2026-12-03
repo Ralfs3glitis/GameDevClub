@@ -1,0 +1,80 @@
+---
+{"dg-publish":true,"permalink":"/canvas/bullet-heaven-mezglu-arhitektura.canvas/","contentClasses":"canvas-page","tags":["canvas"],"dg-note-properties":{"categories":["[[Categories/Projects]]"],"references":["[[Pulciņa nodarbības/18. Pulciņa nodarbība]]"],"created":"2026-11-26T11:29","tags":["canvas"],"cssclasses":[]}}
+---
+
+<div id="Bullet_heaven_mezglu_arhitekturacanvas" class="canvas-wrapper hide">
+	<svg class="canvas-background">
+		<defs>
+			<pattern id="canvas-grid-Bullet_heaven_mezglu_arhitekturacanvas" width="25" height="25" patternUnits="userSpaceOnUse">
+				<circle r="1.5" cx="12.5" cy="12.5"></circle>
+			</pattern>
+		</defs>
+		<rect width="100%" height="100%" fill="url(#canvas-grid-Bullet_heaven_mezglu_arhitekturacanvas)"></rect>
+	</svg>
+	<div class="canvas">
+		<svg class="canvas-edges-container" style="position:absolute;width:1px;height:1px;overflow:visible;">
+			<defs><filter x="-0.1" y="-0.1" width="1.2" height="1.3" id="edge-label-bg">
+			<feFlood flood-color="var(--background-primary)" flood-opacity="1" result="bg"/>
+			<feMerge>
+				<feMergeNode in="bg"/>
+				<feMergeNode in="SourceGraphic"/>
+			</feMerge>
+		</filter></defs>
+		</svg>
+		<div class="canvas-node canvas-node-group has-color" data-node-id="62411a99eddbacda" style="transform: translate(-3840px, -4160px); width: 12274px; height: 1400px; --canvas-color: #a882ff; ">
+	<div class="canvas-node-label">/root un autoload mezgli</div>
+</div>
+<div class="canvas-node canvas-node-group " data-node-id="f3abcf043a99d5b9" style="transform: translate(-3840px, 3840px); width: 7928px; height: 1633px;  ">
+	<div class="canvas-node-label">core (skripti, nav ainas)</div>
+</div>
+<div class="canvas-node canvas-node-group has-color" data-node-id="a576710b9c3c0a84" style="transform: translate(-3840px, -1680px); width: 3374px; height: 1730px; --canvas-color: #53dfdd; ">
+	<div class="canvas-node-label">main.tscn (spēles aina)</div>
+</div>
+<div class="canvas-node canvas-node-group has-color" data-node-id="2b12685337fba513" style="transform: translate(800px, -1680px); width: 3288px; height: 1730px; --canvas-color: #53dfdd; ">
+	<div class="canvas-node-label">player.tscn (spēlētājs)</div>
+</div>
+<div class="canvas-node canvas-node-group has-color" data-node-id="b2bc155434efdf13" style="transform: translate(-3840px, 1043px); width: 3374px; height: 1603px; --canvas-color: #44cf6e; ">
+	<div class="canvas-node-label">Pūla ainas</div>
+</div>
+<div class="canvas-node canvas-node-group has-color" data-node-id="b0300acd2e41a63a" style="transform: translate(5360px, -1680px); width: 3074px; height: 1730px; --canvas-color: #fb464c; ">
+	<div class="canvas-node-label">Pretinieki</div>
+</div>
+<div class="canvas-node canvas-node-group has-color" data-node-id="181db68b7b68b325" style="transform: translate(800px, 1043px); width: 3288px; height: 1603px; --canvas-color: #e9973f; ">
+	<div class="canvas-node-label">Spēju uzvedības (behaviors)</div>
+</div>
+<div class="canvas-node canvas-node-group has-color" data-node-id="a4b864bdca6e1454" style="transform: translate(5360px, 3840px); width: 3074px; height: 1633px; --canvas-color: #e0de71; ">
+	<div class="canvas-node-label">data (.tres resursi)</div>
+</div>
+<div class="canvas-node canvas-node-group " data-node-id="1d11b4547db864b6" style="transform: translate(5360px, 1043px); width: 3074px; height: 1562px;  ">
+	<div class="canvas-node-label">UI (saskarne)</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="d61cdb5488dc7ac0" style="transform: translate(2960px, -5400px); width: 1280px; height: 480px; --canvas-color: #fb464c;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIEFwesSrbcSTanVtaQpgK2AgcHVibGlza3MgwrcgYC1gIHByaXbEgXRzIChgX25hbWVgKSDCtyBgJGAga29uc3RhbnRlIMK3IGAqYCBhYnN0cmFrdHMKYDw8VGlwcyDCtyBmYWlscz4+YCA9IEdvZG90IG1lemdsYSB0aXBzIHVuIGZhaWxzLCBrdXLEgSB0YXMgYXRyb2RhcwpWaXNpIFJlc291cmNlIGxhdWtpIGlyIGBAZXhwb3J0YCAodG9zIHJlZGnEo8STIEluc3Bla3RvcsSBKQoKKipCdWx0YXMqKgotIG5lcMSBcnRyYXVrdGEgbMSrbmlqYSwgcm9tYnMgcGllIHZlY8SBa2EgPSBixJNybmEgbWV6Z2xzIChwaWVkZXIgdmVjxIFrYW0pCi0gbmVwxIFydHJhdWt0YSBsxKtuaWphLCBidWx0YSA9IG1haW7Eq2dhaXMgbm9yxIFkYSB1eiAoZXRpxLdldGUgPSBtYWluxKtnxIEgbm9zYXVrdW1zKQotIHB1bmt0xJN0YSBsxKtuaWphLCBidWx0YSA9IGl6c2F1a3VtcyB2YWkgc2lnbsSBbHMgc3DEk2xlcyBsYWlrxIEKLSBuZXDEgXJ0cmF1a3RhIGzEq25pamEsIHR1a8WhcyB0csSrc3N0xatyaXMgPSBgZXh0ZW5kc2AgKG1hbnRvKQotIHJhdXN0xKt0YSBsxKtuaWphLCB0dWvFoXMgdHLEq3NzdMWrcmlzID0gaWV2xJNybyBsxKtndW11IChgUG9vbGFibGVgKQ=="></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="d53334faa41a8362" style="transform: translate(4880px, -5190px); width: 1040px; height: 280px; --canvas-color: #fb464c;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIFBhbWF0cHJpbmNpcGkKI3ZlaWt0c3DEk2phOiBpenbEk2xlLCBrbyBwYW1hdG8gbcSTcsSranVtcwojYXRrxIFydG90YS1pem1hbnRvxaFhbmE6IHZpZW5hIGxpZXRhLCBrbyBsaWV0byBkYXVkesSBcyB2aWV0xIFzCiNkYXRpOiBzYXR1cnMgZHrEq3ZvIGAudHJlc2AgZmFpbG9zLCBuZXZpcyBrb2TEgQojYXRzYWlzdGU6IHNpc3TEk21hcyBzYXppbsSBcyBhciBzaWduxIFsaWVtLCBuZXZpcyB6aW5vdCB2aWVuYSBwYXIgb3RydQojbMSrZ3Vtczoga29wxKtnYXMgbWV0b2RlcyBrb3DEq2dhcyB2ZWPEgWtrbGFzZXMgdmlldMSB"></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="5d694d95c4a8eaf5" style="transform: translate(-1040px, -5660px); width: 960px; height: 520px; --canvas-color: #fb464c;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIE5hbWUKYEdvZG90IHR5cGUgwrcgZmlsZWAKKipLYXM6KioKKipLxIFwxJNjOioqCj4KYGBgCisgcHVibGljX2ZpZWxkOiBUeXBlICAgICAgICAjIMSrc2EgcGllesSrbWUKLSBfcHJpdmF0ZV9maWVsZDogVHlwZSAgICAgICMgxKtzYSBwaWV6xKttZQpgYGAKLS0tCmBgYAorIG1ldGhvZCgpIFJldHVyblR5cGUgICAgICAgIyDEq3NhIHBpZXrEq21lCmBgYAojdmVpa3RzcMSTamEgI2F0a8SBcnRvdGEtaXptYW50b8WhYW5h"></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="9b9f9d624f0c9177" style="transform: translate(780px, -5320px); width: 2040px; height: 280px; --canvas-color: #fb464c;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="fCBNZWFuaW5nICAgICAgICAgICAgICAgICAgICAgICAgICAgfCBNZXJtYWlkICAgICAgICAgfCBQYXRoIHN0eWxlIHwgQXJyb3cgZW5kICAgICAgICAgICAgICAgICAgICB8IENvbG9yICB8IExhYmVsICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfAp8LS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS18LS0tLS0tLS0tLS0tLS0tLS18LS0tLS0tLS0tLS0tfC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS18CnwgQiBpcyBhIGNoaWxkIG5vZGUgb2YgQSAoQSBvd25zIEIpIHwgQSAqLS0gQiAgICAgICAgIHwgc29saWQgICAgICB8IGZpbGxlZCBkaWFtb25kIGF0IEEgICAgICAgICAgfCBub25lICAgfCB0aGUgdmFyaWFibGUgbmFtZSwgaWYgdGhlcmUgaXMgb25lIHwKfCBBIGhhcyBhIHZhcmlhYmxlIHBvaW50aW5nIGF0IEIgICAgfCBBIC0tPiBCICAgICAgICAgfCBzb2xpZCAgICAgIHwgbm9ybWFsIGFycm93IGF0IEIgICAgICAgICAgICB8IHllbGxvdyB8IHRoZSB2YXJpYWJsZSBuYW1lICAgICAgICAgICAgICAgICAgfAp8IHJ1bnRpbWUgY2FsbCBvciBzaWduYWwgICAgICAgICAgICB8IEEgLi4+IEIgICAgICAgICB8IGRvdHRlZCAgICAgfCBub3JtYWwgYXJyb3cgYXQgQiAgICAgICAgICAgIHwgb3JhbmdlIHwgd2hhdCBpcyBjYWxsZWQgLyBlbWl0dGVkICAgICAgICAgICB8CnwgQiBleHRlbmRzIEEgICAgICAgICAgICAgICAgICAgICAgIHwgQSA8XHwtLSBCICAgICAgIHwgc29saWQgICAgICB8IHRyaWFuZ2xlIG91dGxpbmUgYXQgQSAgICAgICAgfCBwdXJwbGUgfCBleHRlbmRzICAgICAgICAgICAgICAgICAgICAgICAgICAgIHwKfCBCIGZvbGxvd3MgdGhlIHBvb2wgY29udHJhY3QgICAgICAgfCBCIC4uXHw+IFBvb2xhYmxlIHwgZGFzaGVkICAgICB8IHRyaWFuZ2xlIG91dGxpbmUgYXQgUG9vbGFibGUgfCBncmVlbiAgfCBsxKtndW1zICAgICAgICAgICAgICAgICAgICAgICAgICAgICB8Cg=="></div>
+		</div>
+	</div>
+</div>
+	</div>
+</div>
