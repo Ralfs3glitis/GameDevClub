@@ -267,7 +267,7 @@ Tas ir baudāmu darību cikls, kuru spēlētājs atkārtoti pilda, to var darīt
 
 ![Pasted image 20260917150735.png](/img/user/Attachments/Pasted%20image%2020260917150735.png)
 
-Parasti, ciklā ir kāda sarežģīta darbība, atalgojums par to, kuru iztērējot, iegūstam mazu variāciju atkal pildot darbību un turpinot ciklu. 
+Parasti ciklā ir kāda sarežģīta darbība, atalgojums par to, kuru iztērējot, iegūstam mazu variāciju atkal pildot darbību un turpinot ciklu. 
 
 </div></div>
 
