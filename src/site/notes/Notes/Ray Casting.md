@@ -47,7 +47,7 @@ Platformeru spēlēs (piemēram, _Hollow Knight_ vai _Celeste_) tēlam ir precī
 - **Kā tas strādā:** No tēla kājām uz leju tiek raidīti viens vai vairāki īsi stari.
     - Ja stars netrāpa nekam, tēls ir gaisā un jāsāk krist.
     - **Leņķis:** Nolasot zemes *normal* (virsmas leņķi), spēle var pielāgot tēla rotāciju slīpumam (lai viņš nestāvētu taisni uz 45° kalna) vai mainīt pārvietošanās ātrumu, kāpjot kalnā.
-![Pasted image 20260929120135.png](/img/user/Attachments/Pasted%20image%2020260929120135.png)
+![Pasted image 20260929120135.png](/img/user/Attachments/Images/Pasted%20image%2020260929120135.png)
 
 ### 4. Kāju novietojums uz nelīdzenas virsmas (Inverse Kinematics / IK)
 

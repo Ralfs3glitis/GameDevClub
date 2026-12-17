@@ -21,7 +21,7 @@ Iepriekš apskatījām modularitāti mezglu arhitektūrā, kur, piemēram, mezgl
 ### [[Canvas/Godot mezgli canvas.canvas \| Mezglu arhitektūras zīmējums]]
 ## Skriptos
 Pieņemsim, ka mums ir šāda mezglu arhitektūra:
-![Pasted image 20261027122849.png](/img/user/Attachments/Pasted%20image%2020261027122849.png)
+![Pasted image 20261027122849.png](/img/user/Attachments/Images/Pasted%20image%2020261027122849.png)
 Mezglam **Body** ir skripts, kas satur definīciju:
 ```gdscript
 @onready var physical_body: Node2D = $PhysicalBody
@@ -32,7 +32,7 @@ Ja **PhysicalBody** būtu *apakšmezgls* **Player**, definīcija būtu:
 @onready var physical_body: Node2D = $"../PhysicalBody"
 ```
 Tomēr, šo problēmu var apiet, pataisot mezglu par **unikāli nosauktu** mezglu. (labais klikšķis uz mezglu, un tad ieķeksē `Access as Unique Name`)
-![Pasted image 20261027123810.png](/img/user/Attachments/Pasted%20image%2020261027123810.png)
+![Pasted image 20261027123810.png](/img/user/Attachments/Images/Pasted%20image%2020261027123810.png)
 Tagad, vienalga, kur hierarhijā atrodās mezgls, tas vienmēr būs atrodams pēc tā nosaukuma:
 ```gdscript
 @onready var physical_body: Node2D = %PhysicalBody
@@ -43,9 +43,9 @@ Ja skriptā esam eksportējuši mainīgo `physical_body`:
 @export var physical_body: Node2D
 ```
 Inspektorā redzam, ka parādās aile **Physical Body**.
-![Pasted image 20261027124317.png](/img/user/Attachments/Pasted%20image%2020261027124317.png)
+![Pasted image 20261027124317.png](/img/user/Attachments/Images/Pasted%20image%2020261027124317.png)
 Ja, spiežot `Assign...` ievietojam **PhysicalBody** mezglu:
-![Pasted image 20261027124427.png](/img/user/Attachments/Pasted%20image%2020261027124427.png)
+![Pasted image 20261027124427.png](/img/user/Attachments/Images/Pasted%20image%2020261027124427.png)
 Mums ir definēts `physical_body` mainīgais ar **modulāru** atsauci uz mezglu. Varam ātri nomainīt `physical_body` vērtību inspektorā, un atsauce saglabājās, pat, ja pārvietojam **PhysicalBody** mezglu hierarhijā, jo šāda veida atsauce **nav relatīva no izsaucēja**.
 Varam arī pārbaudīt, vai ir piesaistīts mezgls:
 ```gdscript

@@ -28,6 +28,7 @@
 | [[Pulciņa nodarbības/18. Pulciņa nodarbība\|18. Pulciņa nodarbība]] | 26.11.2026 |
 | [[Pulciņa nodarbības/19. Pulciņa nodarbība\|19. Pulciņa nodarbība]] | 03.12.2026 |
 | [[Pulciņa nodarbības/20. Pulciņa nodarbība\|20. Pulciņa nodarbība]] | 15.12.2026 |
+| [[Pulciņa nodarbības/21. Pulciņa nodarbība\|21. Pulciņa nodarbība]] | 17.12.2026 |
 
 { .block-language-dataview}
 

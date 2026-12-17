@@ -10,7 +10,7 @@
 Pieņemsim, ka taisam [[Notes/Pulciņā izmantotās terminoloģijas vārdnīca\|FPS (First-Person Shooter)]] žanra spēli. Šajā žanrā, ieroči parasti ietilpst vienā no 2 kategorijām:
 - **Šāviņa tipa** (Projectile)
 - **Tūlītējs trāpījums** (Hitscan)
-![Pasted image 20260929094215.png\|529](/img/user/Attachments/Pasted%20image%2020260929094215.png)
+![Pasted image 20260929094215.png\|529](/img/user/Attachments/Images/Pasted%20image%2020260929094215.png)
 #### Šāviņa tipa šaušana
 - **Šāviņa tipa** ieroči atšķirās ar to, ka to šāviņam ir noteikts **lidojuma ātrums** un bieži arī **nelineāra trajektorija**. 
   Lai to realizētu, veidojam **reālu objektu**, kas lido ar noteiktu ātrumu un seko noteiktiem likumiem, un tas [[Notes/Collisions, layers and masks\|veido sadursmes]] ar sienām un objektiem.
@@ -36,4 +36,4 @@ Paņēmieni lai realizētu šos ieroču tipus ir diezgan dažādi, taču bieži 
 ![[collision-raycast.png \| center]]
 # Iztestē!
 Ielādē [projektu](https://github.com/Ralfs3glitis/GameDevClubPhysicsTestBowGame) un pārbaudi šāviņus ar lielu ātrumu. Sameklē ar cik lielu ātrumu bultas lido cauri sienai!
-![Pasted image 20261005092718.png\|676](/img/user/Attachments/Pasted%20image%2020261005092718.png)
+![Pasted image 20261005092718.png\|676](/img/user/Attachments/Images/Pasted%20image%2020261005092718.png)

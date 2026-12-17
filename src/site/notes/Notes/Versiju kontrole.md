@@ -56,19 +56,19 @@ Versiju kontrole ir vienīgais veids kā strādāt kopā. Pieņemsim, ka divatā
 ## Kā izmantot Git?
 ### Git
 Lai saprastu galvenās funkcijas, noder šis špikeris:
-![downloadgram.org_639782681_18565978420047114_2407949020572382972_n.jpg](/img/user/Attachments/downloadgram.org_639782681_18565978420047114_2407949020572382972_n.jpg)
+![downloadgram.org_639782681_18565978420047114_2407949020572382972_n.jpg](/img/user/Attachments/Images/downloadgram.org_639782681_18565978420047114_2407949020572382972_n.jpg)
 ### GitHub
 1. Ej uz https://github.com/ un uztaisi profilu (ja tāds vēl nav)
 2. Uzsāc jaunu *Godot* projektu, iespējojot `version control metadata`
-    ![Pasted image 20261013142209.png](/img/user/Attachments/Pasted%20image%2020261013142209.png)
+    ![Pasted image 20261013142209.png](/img/user/Attachments/Images/Pasted%20image%2020261013142209.png)
 3. Atver instalēto [GitHub Desktop](https://desktop.github.com/download/) aplikāciju
 4. Ieej savā profilā
 5. Atver izveidotā *Godot* projekta mapi izmantojot aplikācijas `New repository` funkciju zem **File** vai izmanto `Ctrl + N`
 6. Ievadi datus un `Local path` norādi izveidotā **Godot** projekta lokāciju, `Name` norādi **Godot** projekta nosaukumu.
-   ![Pasted image 20261013142647.png](/img/user/Attachments/Pasted%20image%2020261013142647.png)
+   ![Pasted image 20261013142647.png](/img/user/Attachments/Images/Pasted%20image%2020261013142647.png)
 7. Tagad, veicot izmaiņas **Godot** projektā, redzamas veiktās izmaiņas aplikācijā. Izveido vienu mezglu, un paskaties vai tas uzrādās pie izmaiņām.
-  ![Pasted image 20261013143155.png](/img/user/Attachments/Pasted%20image%2020261013143155.png)
+  ![Pasted image 20261013143155.png](/img/user/Attachments/Images/Pasted%20image%2020261013143155.png)
 8. Tagad, mums ir lokāla versiju kontrole. Lai publicētu šo projektu un pataisītu to globāli pieejamu ikvienam, spied **Publish repository**, pēc tam izvēlies nosaukumu un izslēds `Keep this code private`.
-   ![Pasted image 20261013143614.png](/img/user/Attachments/Pasted%20image%2020261013143614.png)
+   ![Pasted image 20261013143614.png](/img/user/Attachments/Images/Pasted%20image%2020261013143614.png)
 9. Tagad šis repozitorijs ir publicēts internetā!
-   ![Pasted image 20261013143826.png](/img/user/Attachments/Pasted%20image%2020261013143826.png)
+   ![Pasted image 20261013143826.png](/img/user/Attachments/Images/Pasted%20image%2020261013143826.png)

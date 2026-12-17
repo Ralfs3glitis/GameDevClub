@@ -13,7 +13,7 @@ Mūsdienās, vairāk, kā jebkad, ir pieejami bezmaksas rīki datorspēļu izvei
 ## Godot arhitektūra
 - *Godot* arhitektūra ir komplicēta, objektorientēta sistēma.
 - Galvenā īpašība, ar ko _Godot_ atšķirās no citiem dziņiem, ir **mezgli**.
-![Pasted image 20260922174837.png](/img/user/Attachments/Pasted%20image%2020260922174837.png)
+![Pasted image 20260922174837.png](/img/user/Attachments/Images/Pasted%20image%2020260922174837.png)
 ### Mezgli
 #### Definīcija
 - "Mezgli" (_Nodes_) ir galvenais būvmateriāls _Godot_ struktūrā. Tiem piemīt nosaukums un rediģējamas īpašības, un tie manto dažādus iebūvētus _Godot_ tipus, piemēram, objektus. Katram mezglam ir sava konkrēta funkcija, piemēram, parādīt attēlu, atskaņot skaņu, kalpot kā kamera, u.c.

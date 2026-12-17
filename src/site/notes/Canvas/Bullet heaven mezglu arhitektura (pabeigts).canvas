@@ -1,0 +1,645 @@
+---
+{"dg-publish":true,"permalink":"/canvas/bullet-heaven-mezglu-arhitektura-pabeigts.canvas/","contentClasses":"canvas-page","tags":["canvas"],"dg-note-properties":{"categories":["[[Categories/Projects]]"],"references":["[[Pulciņa nodarbības/18. Pulciņa nodarbība]]"],"created":"2026-12-17T12:00","tags":["canvas"],"cssclasses":[]}}
+---
+
+<div id="Bullet_heaven_mezglu_arhitektura_(pabeigts)canvas" class="canvas-wrapper hide">
+	<svg class="canvas-background">
+		<defs>
+			<pattern id="canvas-grid-Bullet_heaven_mezglu_arhitektura_(pabeigts)canvas" width="25" height="25" patternUnits="userSpaceOnUse">
+				<circle r="1.5" cx="12.5" cy="12.5"></circle>
+			</pattern>
+		</defs>
+		<rect width="100%" height="100%" fill="url(#canvas-grid-Bullet_heaven_mezglu_arhitektura_(pabeigts)canvas)"></rect>
+	</svg>
+	<div class="canvas">
+		<svg class="canvas-edges-container" style="position:absolute;width:1px;height:1px;overflow:visible;">
+			<defs><marker id="arrow-vartextmuted" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" markerUnits="strokeWidth">
+			<path d="M0,0.5 L5,3 L0,5.5" fill="none" stroke="var(--text-muted)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+		</marker>
+		<marker id="arrow-vartextmuted-start" markerWidth="6" markerHeight="6" refX="1" refY="3" orient="auto-start-reverse" markerUnits="strokeWidth">
+			<path d="M6,0.5 L1,3 L6,5.5" fill="none" stroke="var(--text-muted)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+		</marker>
+<marker id="arrow-a882ff" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" markerUnits="strokeWidth">
+			<path d="M0,0.5 L5,3 L0,5.5" fill="none" stroke="#a882ff" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+		</marker>
+		<marker id="arrow-a882ff-start" markerWidth="6" markerHeight="6" refX="1" refY="3" orient="auto-start-reverse" markerUnits="strokeWidth">
+			<path d="M6,0.5 L1,3 L6,5.5" fill="none" stroke="#a882ff" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+		</marker>
+<marker id="arrow-44cf6e" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" markerUnits="strokeWidth">
+			<path d="M0,0.5 L5,3 L0,5.5" fill="none" stroke="#44cf6e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+		</marker>
+		<marker id="arrow-44cf6e-start" markerWidth="6" markerHeight="6" refX="1" refY="3" orient="auto-start-reverse" markerUnits="strokeWidth">
+			<path d="M6,0.5 L1,3 L6,5.5" fill="none" stroke="#44cf6e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+		</marker>
+<marker id="arrow-e0de71" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" markerUnits="strokeWidth">
+			<path d="M0,0.5 L5,3 L0,5.5" fill="none" stroke="#e0de71" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+		</marker>
+		<marker id="arrow-e0de71-start" markerWidth="6" markerHeight="6" refX="1" refY="3" orient="auto-start-reverse" markerUnits="strokeWidth">
+			<path d="M6,0.5 L1,3 L6,5.5" fill="none" stroke="#e0de71" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+		</marker>
+<marker id="arrow-e9973f" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" markerUnits="strokeWidth">
+			<path d="M0,0.5 L5,3 L0,5.5" fill="none" stroke="#e9973f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+		</marker>
+		<marker id="arrow-e9973f-start" markerWidth="6" markerHeight="6" refX="1" refY="3" orient="auto-start-reverse" markerUnits="strokeWidth">
+			<path d="M6,0.5 L1,3 L6,5.5" fill="none" stroke="#e9973f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+		</marker><filter x="-0.1" y="-0.1" width="1.2" height="1.3" id="edge-label-bg">
+			<feFlood flood-color="var(--background-primary)" flood-opacity="1" result="bg"/>
+			<feMerge>
+				<feMergeNode in="bg"/>
+				<feMergeNode in="SourceGraphic"/>
+			</feMerge>
+		</filter></defs><path d="M 880 580 C 2084.4982357811905 580, 2675.5017642188095 320, 3880 320" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="f9e2fbd4b973a0df"  marker-end="url(#arrow-vartextmuted)" /><text x="2380" y="450" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="var(--text-muted)">autoload</text>
+<path d="M 2880 520 C 3287.9215610874226 520, 3472.0784389125774 320, 3880 320" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="896d4bf8bf244bf0"  marker-end="url(#arrow-vartextmuted)" /><text x="3380" y="420" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="var(--text-muted)">autoload</text>
+<path d="M 1840 430 C 2657.1854134772598 430, 3062.8145865227402 320, 3880 320" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="0435029fba5ab3f8"  marker-end="url(#arrow-vartextmuted)" /><text x="2860" y="375" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="var(--text-muted)">autoload</text>
+<path d="M 5440 440 C 5053.011628081669 440, 4866.988371918331 320, 4480 320" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="52bf0cdb4ff2bc24"  marker-end="url(#arrow-vartextmuted)" /><text x="4960" y="380" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="var(--text-muted)">current_scene</text>
+<path d="M 6280 500 C 5556.408955279296 500, 5203.591044720704 320, 4480 320" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="854a14285ff8ade8"  marker-end="url(#arrow-vartextmuted)" /><text x="5380" y="410" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="var(--text-muted)">current_scene</text>
+<path d="M 5440 1210 C 4916.366540412093 1210, 5003.633459587907 320, 4480 320" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="622c11652c78622c"  marker-end="url(#arrow-vartextmuted)" /><text x="4960" y="765" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="var(--text-muted)">current_scene</text>
+<path d="M 1520 2450 C 2791.6288766774687 2450, 2608.3711233225313 320, 3880 320" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="57ebfd47c6ad2d12"  marker-end="url(#arrow-vartextmuted)" /><text x="2700" y="1385" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="var(--text-muted)">current_scene</text>
+<path d="M 6360 1280 C 5515.630412674639 1280, 5324.369587325361 320, 4480 320" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="8fa8ab65dafeaa5f"  marker-end="url(#arrow-vartextmuted)" /><text x="5420" y="800" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="var(--text-muted)">current_scene</text>
+<path d="M 2960 500 C 2910 500, 2930 520, 2880 520" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="3eaeb03c20e62d14"  marker-end="url(#arrow-vartextmuted)" /><text x="2920" y="510" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="var(--text-muted)">_pools, viens katrai PackedScene</text>
+<path d="M 3240 2600 C 2549.3886766060086 2600, 2210.6113233939914 2450, 1520 2450" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="1796297449ec2560"  marker-end="url(#arrow-vartextmuted)" />
+<path d="M 1600 2220 C 1502.5936347049126 2220, 1617.4063652950874 2450, 1520 2450" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="2cf9eab0ae0885cb"  marker-end="url(#arrow-vartextmuted)" />
+<path d="M 1900 2910 C 1900 2671.337057757179, 1758.662942242821 2450, 1520 2450" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="584cd3a9fc38b61b"  marker-end="url(#arrow-vartextmuted)" />
+<path d="M 680 2650 C 766.162636914152 2650, 673.837363085848 2450, 760 2450" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="64d93d437ed7d781"  marker-end="url(#arrow-vartextmuted)" />
+<path d="M 680 2220 C 777.4063652950874 2220, 662.5936347049126 2450, 760 2450" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="1ed4d721cb02c1e9"  marker-end="url(#arrow-vartextmuted)" />
+<path d="M 1600 2650 C 1513.837363085848 2650, 1606.162636914152 2450, 1520 2450" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="034c89b07ac89bce"  marker-end="url(#arrow-vartextmuted)" />
+<path d="M 460 3340 C 460 3004.7389077151956, 1140 3185.2610922848044, 1140 2850" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="f81502a530a5fec1"  marker-end="url(#arrow-vartextmuted)" />
+<path d="M 1300 3340 C 1300 3133.815616498242, 1140 3056.184383501758, 1140 2850" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="96ad0449308ad350"  marker-end="url(#arrow-vartextmuted)" />
+<path d="M 1760 3740 C 1326.1336611351371 3740, 1140 3283.866338864863, 1140 2850" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="75480769a67edbf0"  marker-end="url(#arrow-vartextmuted)" />
+<path d="M 460 6770 C 460 4765.313490842022, 1235.3134908420218 2600, 3240 2600" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="5935914b6edc27f0"  marker-end="url(#arrow-vartextmuted)" /><text x="1098.242559065758" y="3933.242559065758" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="var(--text-muted)">health</text>
+<path d="M 460 7660 C 460 5350.645111724922, 930.6451117249217 2600, 3240 2600" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="bc2bd72feded1e76"  marker-end="url(#arrow-vartextmuted)" /><text x="983.9919168968456" y="4263.991916896845" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="var(--text-muted)">stats</text>
+<path d="M 3740 3240 C 3740 3190, 3700 3200, 3700 3150" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="db4f8da548d5e537"  marker-end="url(#arrow-vartextmuted)" /><text x="3720" y="3195" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="var(--text-muted)">inventory</text>
+<path d="M 4240 2390 C 4150.111179783023 2390, 4249.888820216977 2600, 4160 2600" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="8b26e2cd47e8fe7f"  marker-end="url(#arrow-vartextmuted)" /><text x="4200" y="2495" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="var(--text-muted)">_camera</text>
+<path d="M 4320 3720 C 4262.311179592576 3720, 4297.688820407424 3600, 4240 3600" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="ccf6d713d8729154"  marker-end="url(#arrow-vartextmuted)" /><text x="4280" y="3660" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="var(--text-muted)">0..MAX_SLOTS</text>
+<path d="M 2140 6770 C 2140 5476.564265222272, 3740 5253.435734777728, 3740 3960" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="ce03c92fb3f26bc2"  marker-end="url(#arrow-vartextmuted)" /><text x="2940" y="5365" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="var(--text-muted)">passives, 0..MAX_SLOTS</text>
+<path d="M 4000 4970 C 4416.249924924919 4970, 4700 4616.249924924919, 4700 4200" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="4ce13a91d78c1ef8"  marker-end="url(#arrow-vartextmuted)" /><text x="4506.093721846844" y="4741.093721846844" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="var(--text-muted)">_behavior, no data.behavior</text>
+<path d="M 840 8070 C 3026.3759969410567 8070, 4700 6386.375996941057, 4700 4200" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="8811dd58bb8c65ab"  marker-end="url(#arrow-vartextmuted)" /><text x="3589.8909988528962" y="6954.890998852896" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="var(--text-muted)">stats</text>
+<path d="M 5440 2540 C 4137.6943523120235 2540, 3502.3056476879765 2220, 2200 2220" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="908c408e38f0ce64"  marker-end="url(#arrow-vartextmuted)" /><text x="3820" y="2380" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="var(--text-muted)">0..MAX_ENEMIES</text>
+<path d="M 6300 2390 C 4658.590849300516 2390, 3841.4091506994837 2220, 2200 2220" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="944c3815981fd5b4"  marker-end="url(#arrow-vartextmuted)" /><text x="4250" y="2305" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="var(--text-muted)">0..1</text>
+<path d="M 840 7170 C 3433.5211585795864 7170, 5830 5623.521158579586, 5830 3030" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="eb43a3ba1e2c7f76"  marker-end="url(#arrow-vartextmuted)" /><text x="4307.570434467345" y="6072.570434467345" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="var(--text-muted)">health</text>
+<path d="M 840 7170 C 3742.688409044278 7170, 3397.311590955722 2390, 6300 2390" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="1ec81297668deb68"  marker-end="url(#arrow-vartextmuted)" /><text x="3570" y="4780" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="var(--text-muted)">health</text>
+<path d="M 6660 3120 C 6660 2963.795006481867, 6680 2886.204993518133, 6680 2730" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="e97986b3d406e0f8"  marker-end="url(#arrow-vartextmuted)" />
+<path d="M 6200 3370 C 6250 3370, 6230 3460, 6280 3460" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="7d509f999839f97f"  marker-end="url(#arrow-vartextmuted)" /><text x="6240" y="3415" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="var(--text-muted)">1..n</text>
+<path d="M 1330 4630 C 1330 4032.766377369793, 1900 3847.233622630207, 1900 3250" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="7205a681a277a088"  marker-end="url(#arrow-vartextmuted)" /><text x="1615" y="3940" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="var(--text-muted)">0..n</text>
+<path d="M 2200 4630 C 2200 3631.537181463426, 1678.462818536574 2650, 680 2650" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="1b3d08f0b80a2b04"  marker-end="url(#arrow-vartextmuted)" /><text x="1814.4235569512152" y="3265.5764430487848" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="var(--text-muted)">0..MAX_GEMS</text>
+<path d="M 460 5600 C 460 4315.601308004403, 380 3674.398691995597, 380 2390" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="57611d51067af6b0"  marker-end="url(#arrow-vartextmuted)" /><text x="420" y="3995" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="var(--text-muted)">0..n</text>
+<path d="M 1300 5600 C 1300 4264.3054241331965, 380 3725.6945758668035, 380 2390" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="891df685768ef4dc"  marker-end="url(#arrow-vartextmuted)" /><text x="840" y="3995" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="var(--text-muted)">0..n</text>
+<path d="M 2140 5600 C 2140 4135.666704605813, 380 3854.333295394187, 380 2390" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="82546375108c7ef9"  marker-end="url(#arrow-vartextmuted)" /><text x="1260" y="3995" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="var(--text-muted)">0..MAX_VOICES</text>
+<path d="M 6280 5900 C 6330 5900, 6310 5930, 6360 5930" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="ddc2b27b1eca5d83"  marker-end="url(#arrow-vartextmuted)" /><text x="6320" y="5915" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="var(--text-muted)">_stats_screen</text>
+<path d="M 5860 5520 C 5860 5470, 5820 5480, 5820 5430" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="ffd75072a1ccac0e"  marker-end="url(#arrow-vartextmuted)" /><text x="5840" y="5475" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="var(--text-muted)">_stats_panel</text>
+<path d="M 7120 4970 C 5613.018911863855 4970, 4853.018911863855 1280, 6360 1280" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="af68901e333dc30e"  marker-end="url(#arrow-vartextmuted)" />
+<path d="M 4000 7030 C 4064.498061986388 7030, 4015.501938013612 7170, 4080 7170" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="bce2cbaff7eb51d1"  marker-end="url(#arrow-vartextmuted)" /><text x="4040" y="7100" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="var(--text-muted)">levels</text>
+<path d="M 4080 5000 C 4030 5000, 4050 4970, 4000 4970" fill="none" stroke="#a882ff" stroke-width="2" class="canvas-edge" data-edge-id="70c33a3f6f2711ff"  marker-end="url(#arrow-a882ff)" /><text x="4040" y="4985" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#a882ff">extends</text>
+<path d="M 3660 5460 C 3660 5397.90330121496, 3620 5372.09669878504, 3620 5310" fill="none" stroke="#a882ff" stroke-width="2" class="canvas-edge" data-edge-id="0a5f92ead53b47a8"  marker-end="url(#arrow-a882ff)" /><text x="3640" y="5385" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#a882ff">extends</text>
+<path d="M 4160 5820 C 3862.893958324641 5820, 3620 5607.106041675359, 3620 5310" fill="none" stroke="#a882ff" stroke-width="2" class="canvas-edge" data-edge-id="25f17f87dd81b634"  marker-end="url(#arrow-a882ff)" /><text x="3778.5852343717406" y="5676.414765628259" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#a882ff">extends</text>
+<path d="M 4920 7210 C 4870 7210, 4890 7170, 4840 7170" fill="none" stroke="#a882ff" stroke-width="2" class="canvas-edge" data-edge-id="5abcf3d5159814ae"  marker-end="url(#arrow-a882ff)" /><text x="4880" y="7190" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#a882ff">extends</text>
+<path d="M 5780 7040 C 5400.421286160565 7040, 5219.578713839435 7170, 4840 7170" fill="none" stroke="#a882ff" stroke-width="2" class="canvas-edge" data-edge-id="b2980f14945dd0c9"  marker-end="url(#arrow-a882ff)" /><text x="5310" y="7105" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#a882ff">extends</text>
+<path d="M 920 5070 C 855.5019380136116 5070, 904.4980619863884 4930, 840 4930" fill="none" stroke="#44cf6e" stroke-width="2" class="canvas-edge" data-edge-id="b89b283dca1be868"  marker-end="url(#arrow-44cf6e)" /><text x="880" y="5000" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#44cf6e">līgums</text>
+<path d="M 1820 5060 C 1424.5660611429514 5060, 1235.4339388570486 4930, 840 4930" fill="none" stroke="#44cf6e" stroke-width="2" class="canvas-edge" data-edge-id="6e6e8de8bde221e2"  marker-end="url(#arrow-44cf6e)" /><text x="1330" y="4995" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#44cf6e">līgums</text>
+<path d="M 460 5600 C 460 5452, 460 5378, 460 5230" fill="none" stroke="#44cf6e" stroke-width="2" class="canvas-edge" data-edge-id="8d0f73ea53859357"  marker-end="url(#arrow-44cf6e)" /><text x="460" y="5415" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#44cf6e">līgums</text>
+<path d="M 920 5880 C 601.4784151741046 5880, 460 5548.521584825895, 460 5230" fill="none" stroke="#44cf6e" stroke-width="2" class="canvas-edge" data-edge-id="a9ed9933c71949b0"  marker-end="url(#arrow-44cf6e)" /><text x="570.5544056902893" y="5674.445594309711" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#44cf6e">līgums</text>
+<path d="M 1760 5880 C 1231.016068296966 5880, 1368.983931703034 4930, 840 4930" fill="none" stroke="#44cf6e" stroke-width="2" class="canvas-edge" data-edge-id="9c658b7576bf0f3a"  marker-end="url(#arrow-44cf6e)" /><text x="1300" y="5405" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#44cf6e">līgums</text>
+<path d="M 5440 2540 C 3366.4677480203013 2540, 2913.5322519796987 4930, 840 4930" fill="none" stroke="#44cf6e" stroke-width="2" class="canvas-edge" data-edge-id="9d30a328c7aaaf8f"  marker-end="url(#arrow-44cf6e)" /><text x="3140" y="3735" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#44cf6e">līgums: activate = launch</text>
+<path d="M 840 8070 C 891.2249938994628 8070, 868.7750061005372 7970, 920 7970" fill="none" stroke="#e0de71" stroke-width="2" class="canvas-edge" data-edge-id="debd19f695022fb9"  marker-end="url(#arrow-e0de71)" /><text x="880" y="8020" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#e0de71">_mods</text>
+<path d="M 1680 7970 C 1730 7970, 1710 7940, 1760 7940" fill="none" stroke="#e0de71" stroke-width="2" class="canvas-edge" data-edge-id="3859147239824310"  marker-end="url(#arrow-e0de71)" /><text x="1720" y="7955" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#e0de71">stat</text>
+<path d="M 5830 3030 C 5830 4925.890292184651, 5300 5844.109707815349, 5300 7740" fill="none" stroke="#e0de71" stroke-width="2" class="canvas-edge" data-edge-id="46aed13c61068a9e"  marker-end="url(#arrow-e0de71)" /><text x="5565" y="5385" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#e0de71">data</text>
+<path d="M 460 4200 C 460 6313.836322897305, 1966.1636771026947 8050, 4080 8050" fill="none" stroke="#e0de71" stroke-width="2" class="canvas-edge" data-edge-id="5de379efd5757435"  marker-end="url(#arrow-e0de71)" /><text x="1477.3113789135105" y="6917.68862108649" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#e0de71">timeline</text>
+<path d="M 4840 8050 C 4890 8050, 4870 8070, 4920 8070" fill="none" stroke="#e0de71" stroke-width="2" class="canvas-edge" data-edge-id="a4c7b93cbc600c59"  marker-end="url(#arrow-e0de71)" /><text x="4880" y="8060" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#e0de71">enemy</text>
+<path d="M 4700 4200 C 4700 5256.560457333133, 5310 5713.439542666867, 5310 6770" fill="none" stroke="#e0de71" stroke-width="2" class="canvas-edge" data-edge-id="bfcc7811002817fd"  marker-end="url(#arrow-e0de71)" /><text x="5005" y="5485" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#e0de71">data</text>
+<path d="M 4700 4200 C 4700 6386.375996941057, 3026.3759969410567 8070, 840 8070" fill="none" stroke="#e0de71" stroke-width="2" class="canvas-edge" data-edge-id="b3679e2d82641db6"  marker-end="url(#arrow-e0de71)" /><text x="3589.8909988528962" y="6954.890998852896" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#e0de71">player_stats</text>
+<path d="M 3240 7030 C 2511.4727184243543 7030, 2408.5272815756457 7970, 1680 7970" fill="none" stroke="#e0de71" stroke-width="2" class="canvas-edge" data-edge-id="59852a86aec7dd80"  marker-end="url(#arrow-e0de71)" /><text x="2460" y="7500" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#e0de71">modifiers</text>
+<path d="M 5310 6770 C 5310 5879.50800115891, 4890.49199884109 4970, 4000 4970" fill="none" stroke="#e0de71" stroke-width="2" class="canvas-edge" data-edge-id="c060423380844514"  marker-end="url(#arrow-e0de71)" /><text x="4988.934499565408" y="5536.065500434592" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#e0de71">behavior (aina)</text>
+<path d="M 6360 5930 C 5099.9492073729725 5930, 5500.0507926270275 3600, 4240 3600" fill="none" stroke="#e0de71" stroke-width="2" class="canvas-edge" data-edge-id="54bcce4d0b60cab6"  marker-end="url(#arrow-e0de71)" /><text x="5300" y="4765" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#e0de71">inventory</text>
+<path d="M 3740 3960 C 3740 5317.29731451882, 6197.29731451882 7170, 4840 7170" fill="none" stroke="#e0de71" stroke-width="2" class="canvas-edge" data-edge-id="cdb2a6f33ed4305f"  marker-end="url(#arrow-e0de71)" /><text x="4798.9864929445575" y="6073.9864929445575" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#e0de71">upgrade_pool</text>
+<path d="M 2520 7140 C 3824.6133526834683 7140, 4475.386647316532 7040, 5780 7040" fill="none" stroke="#e0de71" stroke-width="2" class="canvas-edge" data-edge-id="3e6141bf3fb2f074"  marker-end="url(#arrow-e0de71)" /><text x="4150" y="7090" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#e0de71">data</text>
+<path d="M 1760 7140 C 1236.7333375801588 7140, 1363.2666624198412 8070, 840 8070" fill="none" stroke="#e0de71" stroke-width="2" class="canvas-edge" data-edge-id="b4406c8c0f2c5425"  marker-end="url(#arrow-e0de71)" /><text x="1300" y="7605" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#e0de71">_player_stats</text>
+<path d="M 6750 850 C 6750 4086.3979977746867, 3.6020022253132993 8140, 3240 8140" fill="none" stroke="#e0de71" stroke-width="2" class="canvas-edge" data-edge-id="d61dc61564bf46de"  marker-end="url(#arrow-e0de71)" /><text x="3781.3507508344924" y="5708.649249165508" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#e0de71">_characters</text>
+<path d="M 480 1010 C 480 4068.221705501418, 181.778294498582 8140, 3240 8140" fill="none" stroke="#e0de71" stroke-width="2" class="canvas-edge" data-edge-id="5e7da7e5d82c191b"  marker-end="url(#arrow-e0de71)" /><text x="713.1668604369682" y="5721.833139563032" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#e0de71">character</text>
+<path d="M 4000 8140 C 4523.266662419841 8140, 4396.733337580159 7210, 4920 7210" fill="none" stroke="#e0de71" stroke-width="2" class="canvas-edge" data-edge-id="88ef20ecbbfd7bf5"  marker-end="url(#arrow-e0de71)" /><text x="4460" y="7675" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#e0de71">starting_ability</text>
+<path d="M 3240 8140 C 2612.3058069409913 8140, 2307.6941930590087 7970, 1680 7970" fill="none" stroke="#e0de71" stroke-width="2" class="canvas-edge" data-edge-id="becc395777b23584"  marker-end="url(#arrow-e0de71)" /><text x="2460" y="8055" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#e0de71">perks</text>
+<path d="M 480 1010 C 480 4221.252715063079, 2568.7472849369206 7040, 5780 7040" fill="none" stroke="#e0de71" stroke-width="2" class="canvas-edge" data-edge-id="d60f9c6ed5407e3c"  marker-end="url(#arrow-e0de71)" /><text x="1925.7802318513452" y="5229.219768148655" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#e0de71">meta_items</text>
+<path d="M 5440 5900 C 3405.540858114865 5900, 2874.459141885135 8070, 840 8070" fill="none" stroke="#e0de71" stroke-width="2" class="canvas-edge" data-edge-id="ad7c3cb1cc2f73c8"  marker-end="url(#arrow-e0de71)" /><text x="3140" y="6985" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#e0de71">stats</text>
+<path d="M 840 7170 C 901.057350089895 7170, 858.942649910105 7040, 920 7040" fill="none" stroke="#e9973f" stroke-width="2" class="canvas-edge" data-edge-id="bf053f68a55174fc"  marker-end="url(#arrow-e9973f)" /><text x="880" y="7105" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#e9973f">take_damage(info)</text>
+<path d="M 460 3340 C 460 1130.8915825609643, 5830 -159.10841743903575, 5830 2050" fill="none" stroke="#e9973f" stroke-width="2" class="canvas-edge" data-edge-id="f0e3b15e7d459443"  marker-end="url(#arrow-e9973f)" /><text x="3145" y="1038.1686869207233" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#e9973f">Pools.take + activate</text>
+<path d="M 5440 2540 C 3770.8876610605266 2540, 3509.1123389394734 430, 1840 430" fill="none" stroke="#e9973f" stroke-width="2" class="canvas-edge" data-edge-id="8c03791c158c140f"  marker-end="url(#arrow-e9973f)" /><text x="3640" y="1485" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#e9973f">emit enemy_died / enemy_hit</text>
+<path d="M 3700 2050 C 3700 487.1666755536596, -1482.8333244463404 580, 80 580" fill="none" stroke="#e9973f" stroke-width="2" class="canvas-edge" data-edge-id="8c29e3195377668f"  marker-end="url(#arrow-e9973f)" /><text x="1303.9375033326223" y="728.9375033326223" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#e9973f">ieraksta player_position</text>
+<path d="M 3380 850 C 3380 2760.5936250286195, 460 2719.4063749713805, 460 4630" fill="none" stroke="#e9973f" stroke-width="2" class="canvas-edge" data-edge-id="12bfe56f78ee2ed9"  marker-end="url(#arrow-e9973f)" /><text x="1920" y="2740" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#e9973f">finished =&gt; reset()</text>
+<path d="M 4080 5000 C 3143.581290233904 5000, 2676.418709766096 5070, 1740 5070" fill="none" stroke="#e9973f" stroke-width="2" class="canvas-edge" data-edge-id="75e8e4afd4521ec8"  marker-end="url(#arrow-e9973f)" /><text x="2910" y="5035" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#e9973f">Pools.take + launch</text>
+<path d="M 1330 5510 C 1330 6122.4704074483925, 460 6157.5295925516075, 460 6770" fill="none" stroke="#e9973f" stroke-width="2" class="canvas-edge" data-edge-id="214a4db0d1940d37"  marker-end="url(#arrow-e9973f)" /><text x="895" y="6140" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#e9973f">take_damage</text>
+<path d="M 960 430 C -348.0978556667694 430, -388.0978556667694 3700, 920 3700" fill="none" stroke="#e9973f" stroke-width="2" class="canvas-edge" data-edge-id="1ad0efb0a961f174"  marker-end="url(#arrow-e9973f)" /><text x="-41.073391750077064" y="2065" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#e9973f">enemy_died</text>
+<path d="M 1300 4060 C 1300 4486.126741709553, 2200 4203.873258290447, 2200 4630" fill="none" stroke="#e9973f" stroke-width="2" class="canvas-edge" data-edge-id="b0d87485c2601611"  marker-end="url(#arrow-e9973f)" /><text x="1750" y="4345" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#e9973f">Pools.take + launch</text>
+<path d="M 2200 4630 C 2200 3787.1097343070096, 3700 3992.8902656929904, 3700 3150" fill="none" stroke="#e9973f" stroke-width="2" class="canvas-edge" data-edge-id="64c8af605cd605b2"  marker-end="url(#arrow-e9973f)" /><text x="2950" y="3890" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#e9973f">add_xp</text>
+<path d="M 3700 2050 C 3700 1063.3693700274657, 2826.6306299725343 430, 1840 430" fill="none" stroke="#e9973f" stroke-width="2" class="canvas-edge" data-edge-id="badf4138168a1d6a"  marker-end="url(#arrow-e9973f)" /><text x="3139.9864862397003" y="870.0135137602997" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#e9973f">emit level_up</text>
+<path d="M 1840 430 C 4687.606714418267 430, 3512.3932855817325 5930, 6360 5930" fill="none" stroke="#e9973f" stroke-width="2" class="canvas-edge" data-edge-id="10c399c36c58926a"  marker-end="url(#arrow-e9973f)" /><text x="4100" y="3180" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#e9973f">level_up</text>
+<path d="M 6280 500 C 4119.762975967684 500, 3040.2370240323166 580, 880 580" fill="none" stroke="#e9973f" stroke-width="2" class="canvas-edge" data-edge-id="141eda9495ae8774"  marker-end="url(#arrow-e9973f)" /><text x="3580" y="540" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#e9973f">iestata character</text>
+<path d="M 1400 710 C 1400 1814.3550153822819, 2240 2235.6449846177184, 2240 3340" fill="none" stroke="#e9973f" stroke-width="2" class="canvas-edge" data-edge-id="c2dc3227e899dffb"  marker-end="url(#arrow-e9973f)" /><text x="1820" y="2025" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#e9973f">enemy_hit / enemy_died</text>
+<path d="M 1760 3740 C 852.2907954636573 3740, 460 4692.290795463658, 460 5600" fill="none" stroke="#e9973f" stroke-width="2" class="canvas-edge" data-edge-id="606cc330d3c74922"  marker-end="url(#arrow-e9973f)" /><text x="769.6090482988715" y="4329.609048298871" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#e9973f">Pools.take + launch</text>
+<path d="M 2240 4140 C 2240 4834.573250276744, 1300 4905.426749723256, 1300 5600" fill="none" stroke="#e9973f" stroke-width="2" class="canvas-edge" data-edge-id="9a4763a49d47e975"  marker-end="url(#arrow-e9973f)" /><text x="1770" y="4870" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#e9973f">Pools.take + launch</text>
+<path d="M 2240 4140 C 2240 4725.368260157655, 2140 5014.631739842345, 2140 5600" fill="none" stroke="#e9973f" stroke-width="2" class="canvas-edge" data-edge-id="18d85444507bc066"  marker-end="url(#arrow-e9973f)" /><text x="2190" y="4870" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#e9973f">Pools.take + launch</text>
+<path d="M 1520 2450 C 3432.150621682298 2450, 4387.849378317702 2390, 6300 2390" fill="none" stroke="#e9973f" stroke-width="2" class="canvas-edge" data-edge-id="e41eca163c4e0c97"  marker-end="url(#arrow-e9973f)" /><text x="3910" y="2420" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#e9973f">instantiate pie boss_time</text>
+<path d="M 5440 1210 C 3598.674390554457 1210, 2721.325609445543 580, 880 580" fill="none" stroke="#e9973f" stroke-width="2" class="canvas-edge" data-edge-id="3ef9b2ff52c2e56d"  marker-end="url(#arrow-e9973f)" /><text x="3160" y="895" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#e9973f">tērē zeltu</text>
+<path d="M 6200 440 C 6250 440, 6230 500, 6280 500" fill="none" stroke="#e9973f" stroke-width="2" class="canvas-edge" data-edge-id="4c5cdf2bf57f461c"  marker-end="url(#arrow-e9973f)" /><text x="6240" y="470" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#e9973f">new_game()</text>
+<path d="M 5820 730 C 5820 815.5102333057278, 5860 854.4897666942722, 5860 940" fill="none" stroke="#e9973f" stroke-width="2" class="canvas-edge" data-edge-id="e072dccd89ea31a5"  marker-end="url(#arrow-e9973f)" /><text x="5840" y="835" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#e9973f">shop()</text>
+<path d="M 5360 5450 C 3671.185030857436 5450, 3888.814969142564 2650, 2200 2650" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="c18036fb4372d7cf"  marker-end="url(#arrow-vartextmuted)" /><text x="3780" y="4050" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="var(--text-muted)">UI bērni: HUD, LevelUpMenu, PauseMenu, GameOverScreen, DebugHud</text>
+		</svg>
+		<div class="canvas-node canvas-node-group has-color" data-node-id="62411a99eddbacda" style="transform: translate(0px, 0px); width: 5160px; height: 1700px; --canvas-color: #a882ff; ">
+	<div class="canvas-node-label">/root, autoload mezgli</div>
+</div>
+<div class="canvas-node canvas-node-group " data-node-id="fe56b48a19ea3b76" style="transform: translate(5360px, 0px); width: 2880px; height: 1700px;  ">
+	<div class="canvas-node-label">Izvēlnes</div>
+</div>
+<div class="canvas-node canvas-node-group has-color" data-node-id="a576710b9c3c0a84" style="transform: translate(0px, 1900px); width: 2960px; height: 2380px; --canvas-color: #53dfdd; ">
+	<div class="canvas-node-label">main.tscn (spēles aina)</div>
+</div>
+<div class="canvas-node canvas-node-group has-color" data-node-id="2b12685337fba513" style="transform: translate(3160px, 1900px); width: 2000px; height: 2380px; --canvas-color: #53dfdd; ">
+	<div class="canvas-node-label">player.tscn (spēlētājs)</div>
+</div>
+<div class="canvas-node canvas-node-group has-color" data-node-id="b0300acd2e41a63a" style="transform: translate(5360px, 1900px); width: 2880px; height: 2380px; --canvas-color: #fb464c; ">
+	<div class="canvas-node-label">Pretinieki</div>
+</div>
+<div class="canvas-node canvas-node-group has-color" data-node-id="b2bc155434efdf13" style="transform: translate(0px, 4480px); width: 2960px; height: 1940px; --canvas-color: #44cf6e; ">
+	<div class="canvas-node-label">Pūla ainas</div>
+</div>
+<div class="canvas-node canvas-node-group has-color" data-node-id="181db68b7b68b325" style="transform: translate(3160px, 4480px); width: 2000px; height: 1940px; --canvas-color: #e9973f; ">
+	<div class="canvas-node-label">Spēju uzvedības (behaviors)</div>
+</div>
+<div class="canvas-node canvas-node-group " data-node-id="1d11b4547db864b6" style="transform: translate(5360px, 4480px); width: 2880px; height: 1940px;  ">
+	<div class="canvas-node-label">UI (saskarne)</div>
+</div>
+<div class="canvas-node canvas-node-group " data-node-id="f3abcf043a99d5b9" style="transform: translate(0px, 6620px); width: 2960px; height: 2000px;  ">
+	<div class="canvas-node-label">core (skripti, nav ainas)</div>
+</div>
+<div class="canvas-node canvas-node-group has-color" data-node-id="a4b864bdca6e1454" style="transform: translate(3160px, 6620px); width: 5080px; height: 2000px; --canvas-color: #e0de71; ">
+	<div class="canvas-node-label">data (.tres resursi)</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="195f04403881d1b9" style="transform: translate(3880px, 150px); width: 600px; height: 340px; --canvas-color: #a882ff;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIC9yb290CmBXaW5kb3dgCgotLS0KCioqS2FzOioqIGthdHJhcyBHb2RvdCBzcMSTbGVzIGFpbnUga29rYSB2aXJzb3RuZS4gVMSBIHBhc3TEgXYgdmllbm3Ek3IuCioqS8SBcMSTYzoqKiB0YWrEgSB2aXNwaXJtcyBpciBhdXRvbG9hZCBtZXpnbGksIHDEk2MgdGFtIHRpZcWhaSBWSUVOQSBwYcWhcmVpesSTasSBIGFpbmEuIEFpbmFzIG1hacWGYSA9IMWhxKsgdmllbmEgYsSTcm5hIG5vbWFpxYZhLg=="></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="210a97a91b33aab2" style="transform: translate(80px, 150px); width: 800px; height: 860px; --canvas-color: #a882ff;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIEdhbWUKYGF1dG9sb2FkIMK3IGdhbWUuZ2RgCgotLS0KCioqS2FzOioqIGdsb2LEgWxzIG1lemdscyBhciBrb3DEq2dpZW0gZmFrdGllbSBwYXIgc3DEk2xpLgoqKkvEgXDEk2M6Kiogdmllbm3Ek3IgcGFzdMSBdiwgdMSBcMSTYyBkYXRpIMWhZWl0IHDEgXJkesSrdm8gYWluYXMgbWFpxYZ1LiBUYXMgaXIgYXLEqyBtxatzdSBrb3DEq2dhaXMga2XFoXM6IHNwxJNsxJN0xIFqcyBzYXZ1IHBvesSrY2lqdSBpZXJha3N0YSB2aWVucmVpeiwgdW4gdmlzaSBwcmV0aW5pZWtpIHRvIGxhc2EuCgotLS0KCmBgYGdkc2NyaXB0CisgcGxheWVyX3Bvc2l0aW9uOiBWZWN0b3IyICAgICAgICAgICAjIFBsYXllciBpZXJha3N0YSBrYXRyxIEga2FkcsSBCisgZW5lbXlfY291bnQ6IGludCAgICAgICAgICAgICAgICAgICAjIGR6xKt2aWUgcHJldGluaWVraSwgbGFzYSBTcGF3bkRpcmVjdG9yCisgY2hhcmFjdGVyOiBDaGFyYWN0ZXJEYXRhICAgICAgICAgICAjIHDEgXJkesSrdm8gYWluYXMgbWFpxYZ1IHV6IHNwxJNsaQorIGdvbGQ6IGludAorIG1ldGFfbGV2ZWxzOiBEaWN0aW9uYXJ5W1N0cmluZ05hbWUsIGludF0gICAjIHZlaWthbGEgcHJlY2VzIGlkID0+IGzEq21lbmlzCisgbWV0YV9pdGVtczogQXJyYXlbUGFzc2l2ZURhdGFdICAgICAjIGtvIHDEgXJkb2QgdmVpa2FscworIHNob3dfc3RhdHNfcGFuZWw6IGJvb2wgICAgICAgICAgICAgIyBpZXN0YXTEq2p1bXM6IHLEgWTEq3QgU3RhdHNTY3JlZW4gZWtyxIFuYSBtYWzEgQorIFNBVkVfVkVSU0lPTjogaW50ICQgICAgICAgICAgICAgICAgIyBwYWxpZWxpbmksIGthZCBtYWluxIFzIHNhZ2xhYsSBxaFhbmFzIGZvcm3EgXRzCmBgYAoKLS0tCgpgYGBnZHNjcmlwdAorIHNhdmVfZ2FtZSgpICAgIyBKU09OIHV6IHVzZXI6Ly8KKyBsb2FkX2dhbWUoKSAgICMgamEgdmFqYWcsIHDEgXJ2ZWlkbyB2ZWPEgXMgdmVyc2lqYXMKYGBgCiN2ZWlrdHNwxJNqYQ=="></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="b5e2265c750ec8c4" style="transform: translate(1920px, 150px); width: 960px; height: 740px; --canvas-color: #a882ff;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIFBvb2xzCmBhdXRvbG9hZCDCtyBwb29scy5nZGAKCi0tLQoKKipLYXM6KiogdmllbmFzIGR1cnZpcywgY2F1ciBrdXLEgW0gZG9kYXMgdmlzcywga2FzIGJpZcW+aSBkemltc3QgdW4gbWlyc3QuCioqS8SBcMSTYzoqKiBwxatscyBzYW1hemluYSBsxJNjaWVudXMsIGtvIHJhZGEgaW5zdGFudGlhdGUoKS4gVMSBIGvEgSB2aXNzIGlldCBjYXVyIHZpZW7EgW0gZHVydsSrbSwgYGVuYWJsZWQgPSBmYWxzZWAgaXpzbMSTZHogcMWrbHUsIHVuIG3Ek3MgdmFyYW0gaXptxJNyxKt0IGF0xaHEt2lyxKtidS4KCi0tLQoKYGBgZ2RzY3JpcHQKKyBlbmFibGVkOiBib29sICAgICAgICAgICAgICAgICAgICAgICMgZmFsc2UgPSBwYXJhc3RhaXMgaW5zdGFudGlhdGUgLyBxdWV1ZV9mcmVlCi0gX3Bvb2xzOiBEaWN0aW9uYXJ5W1BhY2tlZFNjZW5lLCBQb29sXSAgICMgdmllbnMgUG9vbCBrYXRyYWkgYWluYWkKYGBgCgotLS0KCmBgYGdkc2NyaXB0CisgdGFrZShzY2VuZTogUGFja2VkU2NlbmUsIHBhcmVudDogTm9kZSA9IG51bGwpIE5vZGUyRCAgICMgcGFtb2RpbmEgZ3Vsb8WhdSBtZXpnbHUgdmFpIGl6dmVpZG8gamF1bnUKKyBnaXZlX2JhY2sobm9kZTogTm9kZTJEKSAgICAgICAgICAgICMgbm9saWVrIG1lemdsdSBhdHBha2HEvCBwxatsxIEgKHRvIGl6c2F1YyBmaW5pc2hlZCkKKyBwcmV3YXJtKHNjZW5lOiBQYWNrZWRTY2VuZSwgY291bnQ6IGludCkgICAjIGl6dmVpZG8gaWVwcmlla8WhIChuZWFrdMSrdmkgbWFrc8SBIGdhbmRyxKt6IG5la28pCmBgYAojdmVpa3RzcMSTamEgI2F0a8SBcnRvdGEtaXptYW50b8WhYW5h"></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="c46563634db6c562" style="transform: translate(960px, 150px); width: 880px; height: 560px; --canvas-color: #a882ff;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIEV2ZW50cwpgYXV0b2xvYWQgwrcgZXZlbnRzLmdkYAoKLS0tCgoqKkthczoqKiBnbG9ixIFsYSBzaWduxIFsdSBzdGFjaWphIChHbG9iYWwgU2lnbmFsIEJ1cykuCioqS8SBcMSTYzoqKiBzaXN0xJNtYXMsIGthcyB2aWVuYSBwYXIgb3RydSBuZXppbmEsIHZhciByZWHEo8STdCB1eiB0xIFtIHBhxaHEgW0gemnFhsSBbSAocHJldGluaWVrcyBub21pcmEsIHNwxJNsxJN0xIFqcyB6YXVkxJNqYSBkesSrdsSrYmFzKS4KCi0tLQoKYGBgZ2RzY3JpcHQKKyBzaWduYWwgZW5lbXlfZGllZChwb3NpdGlvbjogVmVjdG9yMiwgeHA6IGludCkgICAjIGt1ciwgdW4gY2lrIFhQIG5vbWVzdAorIHNpZ25hbCBlbmVteV9oaXQocG9zaXRpb246IFZlY3RvcjIsIGFtb3VudDogZmxvYXQpICAgIyBrYXRycyB0csSBcMSranVtcywgZGFtYWdlIHNrYWl0xLxpZW0KKyBzaWduYWwgbGV2ZWxfdXAobGV2ZWw6IGludCkgICAgICAgICMgTGV2ZWxVcE1lbnUga2xhdXPEgXMKYGBgCiNhdHNhaXN0ZQ=="></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="6f0acab3772a3d40" style="transform: translate(2960px, 150px); width: 840px; height: 700px; --canvas-color: #a882ff;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIFBvb2wKYFJlZkNvdW50ZWQgwrcgY29yZS9wb29sLmdkYAoKLS0tCgoqKkthczoqKiBndWxvxaF1IG1lemdsdSBrcsSBanVtcyBWSUVOQUkgYWluYWkuCioqS8SBcMSTYzoqKiB0xIEgaXIgdGlrYWkgdXpza2FpdGUsIHTEgXDEk2MgdGFpIG5hdiBqxIFixat0IGtva8SBLiBNZXpnbGksIGtvIHTEgSBpenNuaWVkeiwgZHrEq3ZvIGtvbnRlaW5lcm9zLgoKLS0tCgpgYGBnZHNjcmlwdAorIHNjZW5lOiBQYWNrZWRTY2VuZQotIF9mcmVlOiBBcnJheVtOb2RlMkRdICAgIyBndWxvxaFpZTogcGFzbMSTcHRpLCBwcm9jZXNzIERJU0FCTEVECmBgYAoKLS0tCgpgYGBnZHNjcmlwdAorIHRha2UocGFyZW50OiBOb2RlKSBOb2RlMkQgICAjIHBhbW9kaW5hIHZpZW51IChuZWthZCBuZWF0Z3JpZcW+IG51bGwpCi0gX3JlbGVhc2Uobm9kZTogTm9kZTJEKSAgICAgICMgcMSTYyBmaW5pc2hlZDogcmVzZXQsIHBhc2zEk3BqLCBpenNsxJNkeiwgbm9saWVrIGF0cGFrYcS8CmBgYAojdmVpa3RzcMSTamE="></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text " data-node-id="80ff6a841ea7639c" style="transform: translate(5440px, 150px); width: 760px; height: 580px; ">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIE1haW5NZW51CmBDb250cm9sIMK3IHVpL21haW5fbWVudS50c2NuYAoKLS0tCgoqKkthczoqKiBwaXJtYWlzIGVrcsSBbnMuCioqS8SBcMSTYzoqKiBjZW50cnMgc3RhcnAgc3DEk2xlcyByZWl6xJNtOiBzcMSTbMSTdCB2YWkgaWV0IHV6IHZlaWthbHUuCgotLS0KCmBgYGdkc2NyaXB0CisgY29udGludWVfZ2FtZSgpCisgbmV3X2dhbWUoKSAgICAgICAgIyA9PiBDaGFyYWN0ZXJTZWxlY3QKKyBsb2FkX2dhbWUoKSAgICAgICAjIEdhbWUubG9hZF9nYW1lKCkKKyBzZXR0aW5ncygpICAgICAgICAjIHNrYcS8dW1zICsgc2zEk2R6aXMgInLEgWTEq3QgcsSBZMSrdMSBanVzIgorIHNob3AoKSAgICAgICAgICAgICMgPT4gU2hvcAorIHF1aXQoKQpgYGA="></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text " data-node-id="778a3a22510aa76b" style="transform: translate(6280px, 150px); width: 940px; height: 700px; ">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIENoYXJhY3RlclNlbGVjdApgQ29udHJvbCDCtyB1aS9jaGFyYWN0ZXJfc2VsZWN0LnRzY25gCgotLS0KCioqS2FzOioqIGVrcsSBbnMsIGt1csSBIGl6dsSTbGFzLCBhciBrbyBzcMSTbMSTdC4KKipLxIFwxJNjOioqIHRhcyBwYXRzIGF0cm9kIHZpc3VzIHZhcm/FhnUgZmFpbHVzLCB0xIFwxJNjLCBwaWV2aWVub2pvdCB2YXJvbmksIMWhaXMgZWtyxIFucyBuYXYgasSBbGFiby4gSXp2xJNsaSBzYWdsYWLEgSBHYW1lLCBqbyDFocSrIGFpbmEgdMWrbMSrdCB0aWtzIG5vbWFpbsSrdGEuCioqVXptYW7Eq2J1OioqIHDEgXJiYXVkaSBtYXBlcyBza2VuxJPFoWFudSBla3Nwb3J0xJN0xIEgdmVyc2lqxIEgKGAucmVtYXBgIGZhaWxpKS4KCi0tLQoKYGBgZ2RzY3JpcHQKLSBfY2hhcmFjdGVyczogQXJyYXlbQ2hhcmFjdGVyRGF0YV0gICMgYXRyYXN0aSBtYXDEkyBkYXRhL2NoYXJhY3RlcnMvCmBgYAoKLS0tCgpgYGBnZHNjcmlwdAotIF9zY2FuX2NoYXJhY3RlcnMoKSAgICAgICAgICAgICAgICAgIyBEaXJBY2Nlc3MgcGEgbWFwaQotIF9vbl9jaGFyYWN0ZXJfY2hvc2VuKGNoYXJhY3RlcjogQ2hhcmFjdGVyRGF0YSkgICAjIEdhbWUuY2hhcmFjdGVyID0gaXp2xJNsxJN0YWlzLCBpZWzEgWTEkyBtYWluLnRzY24KYGBg"></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text " data-node-id="7507af38af9c024d" style="transform: translate(5440px, 940px); width: 840px; height: 540px; ">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIFNob3AKYENvbnRyb2wgwrcgdWkvc2hvcC50c2NuYAoKLS0tCgoqKkthczoqKiB2ZWlrYWxzLCBrdXLEgSB0xJNyxJMgemVsdHUgcGFzdMSBdsSrZ2llbSB1emxhYm9qdW1pZW0uCioqS8SBcMSTYzoqKiB2ZWlrYWxhIHByZWNlcyBpciBQYXNzaXZlRGF0YSwga28gc3DEk2xlcyBzxIFrdW3EgSBwaWVsaWV0byBrxIEgU3RhdE1vZGlmaWVyLCB0xIFwxJNjIHZlaWthbHMgYXRrxIFydG90aSBpem1hbnRvIHLEgWTEq3TEgWp1IHNpc3TEk211LiBOZWvEgWRhcyBqYXVuYXMgbWF0ZW3EgXRpa2FzLgoKLS0tCgpgYGBnZHNjcmlwdAorIGJ1eShpdGVtOiBQYXNzaXZlRGF0YSkgICAgICAgICAgIyBwYcWGZW0gemVsdHUsIHBhYXVnc3RpbmEgR2FtZS5tZXRhX2xldmVsc1tpdGVtLmlkXQotIF9wcmljZShpdGVtOiBQYXNzaXZlRGF0YSkgaW50ICAgIyBhdWcgbMSrZHogYXIgbMSrbWVuaQpgYGAKI2F0a8SBcnRvdGEtaXptYW50b8WhYW5h"></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text " data-node-id="71ea225c6a72841a" style="transform: translate(6360px, 940px); width: 760px; height: 680px; ">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIFN3YXJtVGVzdApgTm9kZTJEIMK3IGRlYnVnL3N3YXJtX3Rlc3QudHNjbmAKCi0tLQoKKipLYXM6KiogMS4gbm9kYXJixKtiYXMgc2xvZHplcyB0ZXN0czogc3DEk2zEk3TEgWpzIHVuIHRpayBwcmV0aW5pZWt1LCBjaWsgcGllcHJhc2kuCioqS8SBcMSTYzoqKiBtxJNzIHRvIHBhdHVyYW0gdXogdmlzaWVtIGxhaWtpZW0ga8SBIHZlaWt0c3DEk2phcyB0ZXN0dS4gUGFsYWlkIHRvIHDEk2Mga2F0cmFzIGxpZWxhcyBpem1hacWGYXMuIEphIHNrYWl0bGlzIHBhc2xpa3RpbsSBasSBcywgdmFpbsSrZ2EgaXIgcMSTZMSTasSBIGl6bWFpxYZhLgoKLS0tCgpgYGBnZHNjcmlwdAorIGVuZW15X3RhcmdldDogaW50ICAgIyDihpEgLyDihpMgcGlldmllbm8gdmFpIG5vxYZlbSAxMDAKYGBgCgotLS0KCmBgYGdkc2NyaXB0Ci0gX3NwYXduX2JhdGNoKCkgICAjIHJhZGEgY2F1ciDEq3N0byBTcGF3bkRpcmVjdG9yIGtvZHUKYGBgCiN2ZWlrdHNwxJNqYQ=="></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="79c97151d63eb7e8" style="transform: translate(760px, 2050px); width: 760px; height: 800px; --canvas-color: #53dfdd;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIE1haW4KYE5vZGUyRCDCtyBtYWluLnRzY25gCgotLS0KCioqS2FzOioqIHZpZW5hIHNwxJNsZXMgcmVpemU6IHNwxJNsZXMgYWluYS4KKipLxIFwxJNjOioqIHZpc3MsIGthcyBwaWVkZXIgxaFhaSByZWl6ZWksIGR6xKt2byB6ZW0gdMSBcy4gS2FkIHNwxJNsZSBiZWlkemFzLCBhaW5hIHRpZWsgYXRicsSrdm90YSwgdW4gdmlzcyB0YWrEgSBwYXrFq2QgYmV6IG1hbnXEgWxhcyB0xKtyxKvFoWFuYXMuCgotLS0KCmBgYGdkc2NyaXB0CisgYm9zc19zY2VuZTogUGFja2VkU2NlbmUKKyBib3NzX3RpbWU6IGZsb2F0ICAgICAgICAgICAgIyBwaWVtLiAxMCBtaW7Fq3RlcwotIF90aW1lOiBmbG9hdCAgICAgICAgICAgICAgICAjIHNla3VuZGVzIGtvcMWhIHNwxJNsZXMgc8SBa3VtYQotIF9tdXNpYzogQXVkaW9TdHJlYW1QbGF5ZXIgICAjIG5hdiBwxatsxIE6IHTEgSBpciB0aWthaSB2aWVuYQpgYGAKCi0tLQoKYGBgZ2RzY3JpcHQKLSBfcHJvY2VzcyhkZWx0YSkgICAgICAgIyBza2FpdGEgbGFpa3UsIGF0amF1bm8gSFVEIHRhaW1lcmkKLSBfb25fcGxheWVyX2RpZWQoKSAgICAgIyA9PiBfZW5kX3J1bihmYWxzZSkKLSBfb25fYm9zc19kZWZlYXRlZCgpICAgIyA9PiBfZW5kX3J1bih0cnVlKQotIF9lbmRfcnVuKHdvbjogYm9vbCkgICAjIHBhdXplLCBpZWRvZCB6ZWx0dSwgYXR2ZXIgR2FtZU92ZXJTY3JlZW4sIHNhZ2xhYsSBCmBgYA=="></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="1a5ca6bd296a77fc" style="transform: translate(1600px, 2050px); width: 600px; height: 340px; --canvas-color: #53dfdd;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIEVuZW1pZXMKYE5vZGUyRCDCtyBjb250YWluZXJgCgotLS0KCioqS2FzOioqIHZpZW5rxIFyxaFzICJtYXBlcyIgbWV6Z2xzIGJleiBza3JpcHRhLgoqKkvEgXDEk2M6KiogdmlzaSBkesSrdmllIHByZXRpbmlla2kgKHVuIGJvc3MpIGlyIMWhZWl0LCB0xIFwxJNjIHRvcyB2aWVnbGkgYXRyYXN0LCBzYXNrYWl0xKt0IHVuIG5vdMSrcsSrdC4="></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="d1fd7e789d648350" style="transform: translate(1600px, 2910px); width: 600px; height: 340px; --canvas-color: #53dfdd;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIFByb2plY3RpbGVzCmBOb2RlMkQgwrcgY29udGFpbmVyYAoKLS0tCgoqKkthczoqKiBtYXBlcyBtZXpnbHMuCioqS8SBcMSTYzoqKiBgUG9vbHMudGFrZSgpYCBrYXRydSDFocSBdmnFhnUgaWVsaWVrIMWhZWl0LCBsYWkgdGllIG5lcGllZ3J1xb5vIGtva3Uu"></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="1ca43bb24ca8d822" style="transform: translate(80px, 2480px); width: 600px; height: 340px; --canvas-color: #53dfdd;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIFBpY2t1cHMKYE5vZGUyRCDCtyBjb250YWluZXJgCgotLS0KCioqS2FzOioqIG1hcGVzIG1lemdscy4KKipLxIFwxJNjOioqIMWhZWl0IGlyIFhQIGtyaXN0xIFsaS4gVGFzIGF0cm9kYXMga29rxIEgYWdyaSwgdMSBcMSTYyBrcmlzdMSBbGkgdGllayB6xKttxJN0aSB6ZW0gcHJldGluaWVraWVtLg=="></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="6bc1ff89b81c3621" style="transform: translate(80px, 2050px); width: 600px; height: 340px; --canvas-color: #53dfdd;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIEVmZmVjdHMKYE5vZGUyRCDCtyBjb250YWluZXJgCgotLS0KCioqS2FzOioqIG1hcGVzIG1lemdscy4KKipLxIFwxJNjOioqIGRhbWFnZSBza2FpdMS8aSwgdHLEgXDEq2p1bXUgZGHEvGnFhmFzIHVuIHNrYcWGdSBhdHNrYcWGb3TEgWppLiBUYXMgYXRyb2RhcyBrb2vEgSB2xJNsdSwgdMSBcMSTYyBlZmVrdGkgaXIgdmlyc3B1c8STLg=="></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="03360557289f31bf" style="transform: translate(1600px, 2480px); width: 600px; height: 340px; --canvas-color: #53dfdd;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIFVJCmBDYW52YXNMYXllcmAKCi0tLQoKKipLYXM6KiogYXRzZXZpxaHEt3MgesSrbcSTxaFhbmFzIHNsxIFuaXMuCioqS8SBcMSTYzoqKiB2aXNzIHV6IHTEgSBwYWxpZWsgdXogdmlldGFzIGVrcsSBbsSBLCBrYW3Ek3Iga2FtZXJhIGt1c3RhcyAoSFVELCBpenbEk2xuZXMpLg=="></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="7696c9ccd9f0cfdf" style="transform: translate(80px, 3340px); width: 760px; height: 860px; --canvas-color: #53dfdd;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIFNwYXduRGlyZWN0b3IKYE5vZGUgwrcgZGlyZWN0b3Ivc3Bhd25fZGlyZWN0b3IuZ2RgCgotLS0KCioqS2FzOioqIGl6bGVtaiwga2FkLCBrxIFkdXMgdW4ga3VyIHJhZMSrdCBwcmV0aW5pZWt1cy4KKipLxIFwxJNjOioqIGxhc2EgdmnEvMWGdSBsYWlrYSBncmFmaWt1IChkYXR1cykgdW4gcmFkYSBwcmV0aW5pZWt1cyB1eiBncmVkemVuYSB0aWXFoWkgxIFycHVzIGthbWVyYXMuIFRhcyBhcsSrIHV6dHVyIHN0aW5ncm8gcHJldGluaWVrdSBsaW1pdHUgKE1BWF9FTkVNSUVTKSwga2FzIG3Fq3Mgbm90dXIga2FkcmEgYnVkxb5ldMSBLgoKLS0tCgpgYGBnZHNjcmlwdAorIHRpbWVsaW5lOiBBcnJheVtTcGF3blJ1bGVdICAgICAgICAgIyB2acS8xYZpIGvEgSAudHJlcyBmYWlsaQorIGVuZW15X3NjZW5lOiBQYWNrZWRTY2VuZSAgICAgICAgICAgIyB2aWVuxKtnxIEgcHJldGluaWVrYSBhaW5hCisgTUFYX0VORU1JRVM6IGludCAkICAgICAgICAgICAgICAgICAjIHN0aW5ncnMgbGltaXRzOiBzYXJnxIEgMTYsNiBtcwotIF90aW1lOiBmbG9hdCAgICAgICAgICAgICAgICAgICAgICAgIyBzZWt1bmRlcyBrb3DFoSBzcMSTbGVzIHPEgWt1bWEKLSBfYWNjOiBEaWN0aW9uYXJ5W1NwYXduUnVsZSwgZmxvYXRdICMgZGHEvMSTamFzIHJhZMSrxaFhbmFzICgwLDUgc2VrdW5kxJMgc3RyxIFkxIEpCmBgYAoKLS0tCgpgYGBnZHNjcmlwdAorIGRpZmZpY3VsdHkoKSBmbG9hdCAgICAgICAgICMgdmllbnMgcmVpemluxIF0xIFqcywga2FzIGF1ZyBrYXRydSBtaW7Fq3RpCi0gX3BoeXNpY3NfcHJvY2VzcyhkZWx0YSkgICAgIyBpenBpbGRhIGxhaWthIGdyYWZpa3UKLSBfc3Bhd24oZGF0YTogRW5lbXlEYXRhKSAgICAjIFBvb2xzLnRha2UgKyBhY3RpdmF0ZQotIF9yaW5nX3Bvc2l0aW9uKCkgVmVjdG9yMiAgICMgdGllxaFpIMSBcnB1cyBrYW1lcmFzIHNrYXRhCi0gX3JlY3ljbGVfZmFyX2VuZW1pZXMoKSAgICAgIyBwxIFydmlldG8gYXRwYWxpY8STanVzLCBuZXZpcyBhdGJyxKt2bwpgYGAKI3ZlaWt0c3DEk2phICNkYXRp"></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="a3380ce37be0b517" style="transform: translate(920px, 3340px); width: 760px; height: 720px; --canvas-color: #53dfdd;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIEdlbVNwYXduZXIKYE5vZGVgCgotLS0KCioqS2FzOioqIGtsYXVzxIFzLCBrYWQgcHJldGluaWVraSBtaXJzdCwgdW4gbm9tZXQga3Jpc3TEgWx1cy4KKipLxIFwxJNjOioqIHByZXRpbmlla3MgbmV6aW5hLCBrYSBrcmlzdMSBbGkgZWtzaXN0xJM7IGRhcmJ1IGRhcmEgxaFpcyBrbGF1c8SrdMSBanMuIEthZCB1eiB6ZW1lcyBpciBwYXIgZGF1ZHoga3Jpc3TEgWx1LCB0YXMgdG9zIGFwdmllbm8sIGpvIG1hesSBayBvYmpla3R1IGlyIGxhYsSBayBuZWvEgSBsxJN0xIFraSBvYmpla3RpLgoKLS0tCgpgYGBnZHNjcmlwdAorIGdlbV9zY2VuZTogUGFja2VkU2NlbmUKKyBNQVhfR0VNUzogaW50ICQgICAgICAgICAgIyB2YWlyxIFrID0+IGFwdmllbm8KYGBgCgotLS0KCmBgYGdkc2NyaXB0Ci0gX29uX2VuZW15X2RpZWQocG9zaXRpb246IFZlY3RvcjIsIHhwOiBpbnQpICAgIyBQb29scy50YWtlICsgbGF1bmNoCi0gX21lcmdlX2dlbXMoKSAgICAgICAgICAgICAgICAgICAgICAjIGRhdWR6IG1henUgPT4gdmllbnMgbGllbHMKYGBgCiN2ZWlrdHNwxJNqYSAjYXRzYWlzdGU="></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="964a8280dd606b3d" style="transform: translate(1760px, 3340px); width: 960px; height: 800px; --canvas-color: #53dfdd;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIEZ4U3Bhd25lcgpgTm9kZSDCtyBzdWzEq2d1bXMgKGdhbWUgZmVlbClgCgotLS0KCioqS2FzOioqIHZpZW5zIGtsYXVzxKt0xIFqcywga2FzIHRyxIFwxKtqdW11cyB1biBuxIF2ZXMgcMSBcnbEk3LFoSBza2FpdMS8b3MsIGR6aXJrc3RlbMSTcyB1biBza2HFhsSBcy4KKipLxIFwxJNjOioqIHZpc3Mgc3VsxKtndW1zIHBpZXZpZW5vamFzIMWhZWl0IGNhdXIgRXZlbnRzLCBuZWFpenRpZWtvdCBwcmV0aW5pZWt1cyB2YWkgaWVyb8SNdXMuIFRhcyBhcsSrIHV6dHVyIGxpbWl0dXMsIGpvIDMwMCBlZmVrdGkgdmllbsSBIGthZHLEgSBpciBsxJNjaWVucy4KCi0tLQoKYGBgZ2RzY3JpcHQKKyBkYW1hZ2VfbnVtYmVyX3NjZW5lOiBQYWNrZWRTY2VuZQorIGhpdF9lZmZlY3Rfc2NlbmU6IFBhY2tlZFNjZW5lCisgc2Z4X3NjZW5lOiBQYWNrZWRTY2VuZQorIE1BWF9OVU1CRVJTX1BFUl9GUkFNRTogaW50ICQgICAgICAgIyBsaW1pdHMgdmllbmFtIGthZHJhbQorIE1BWF9WT0lDRVM6IGludCAkICAgICAgICAgICAgICAgICAgIyB2aWVubGFpa3VzIHNrYW5vxaHEgXMgc2thxYZhcwpgYGAKCi0tLQoKYGBgZ2RzY3JpcHQKLSBfb25fZW5lbXlfaGl0KHBvc2l0aW9uOiBWZWN0b3IyLCBhbW91bnQ6IGZsb2F0KSAgICMgc2thaXRsaXMgKyBkemlya3N0ZWxlICh0dXZ1cyBza2FpdMS8dXMgYXB2aWVubykKLSBfb25fZW5lbXlfZGllZChwb3NpdGlvbjogVmVjdG9yMiwgeHA6IGludCkgICAjIG7EgXZlcyBza2HFhmEgLyBlZmVrdHMKYGBgCiN2ZWlrdHNwxJNqYSAjYXRzYWlzdGU="></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="8161dad8294a2dd3" style="transform: translate(3240px, 2050px); width: 920px; height: 1100px; --canvas-color: #53dfdd;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIFBsYXllcgpgQ2hhcmFjdGVyQm9keTJEIMK3IGVudGl0aWVzL3BsYXllci9wbGF5ZXIudHNjbmAKCi0tLQoKKipLYXM6KiogdmFyb25pcywga28gdmFkYSBhciBXQVNELgoqKkvEgXDEk2M6Kiogc3DEk2xlcyBjZW50cnMuIFRhbSBwaWVkZXIgc2F2aSByxIFkxKt0xIFqaSAoU3RhdHMpIHVuIGR6xKt2xKtiYSAoSGVhbHRoKSwgdW4gdGFtIGR6ZW5hcyBwYWthxLwga2F0cnMgcHJldGluaWVrcy4gQ2hhcmFjdGVyQm9keTJEIGlyIGTEgXJncywgYmV0IHNwxJNsxJN0xIFqcyBpciB0aWthaSBWSUVOUy4KCi0tLQoKYGBgZ2RzY3JpcHQKKyBzdGF0czogU3RhdHMgICAgICAgICAgICAgICAgICAgICAgICMgdmlzaSBzcMSTbMSTdMSBamEgcsSBZMSrdMSBamksIGdhbGEgdsSTcnTEq2JhcworIGhlYWx0aDogSGVhbHRoICAgICAgICAgICAgICAgICAgICAgIyBkesSrdsSrYmFzIGtvbXBvbmVudGUKKyBpbnZlbnRvcnk6IEludmVudG9yeSAgICAgICAgICAgICAgICMgaWVyb8SNaSB1biBwYXPEq3bEgXMgc3DEk2phcworIGxldmVsOiBpbnQKKyB4cDogaW50CisgeHBfY3VydmU6IEN1cnZlICAgICAgICAgICAgICAgICAgICAjIGNpayBYUCB2YWphZyBrYXRyYW0gbMSrbWVuaW0KKyBpZnJhbWVzOiBmbG9hdCAgICAgICAgICAgICAgICAgICAgICMgY2lrIHNla3VuZGVzIGlsZ3N0IGktZnJhbWVzIHDEk2MgdHLEgXDEq2p1bWEKLSBfaWZyYW1lc19sZWZ0OiBmbG9hdCAgICAgICAgICAgICAgICMgY2lrIG5vIHTEgW0gdsSTbCBhdGxpY2lzCi0gX2NhbWVyYTogUGxheWVyQ2FtZXJhCi0gX3Nwcml0ZTogU3ByaXRlMkQKLSBfc2hhcGU6IENvbGxpc2lvblNoYXBlMkQKLSBfaHVydGJveDogQXJlYTJEIMK3IG1hc2sgMiBlbmVteSAgICAjIHBhbWFuYSBwcmV0aW5pZWt1cywga2FzIHBpZXNrYXJhcwotIF9tYWduZXQ6IEFyZWEyRCDCtyBsYXllciAxIMK3IHJhZGl1cyA9IE1BR05FVCAgICMgcGlldmVsayBrcmlzdMSBbHVzCmBgYAoKLS0tCgpgYGBnZHNjcmlwdAorIHNpZ25hbCBkaWVkKCkgICAgICAgICAgICAgICAgICAgICAgIyBNYWluIGtsYXVzxIFzIHVuIGJlaWR6IHNwxJNsaQorIHNpZ25hbCBkYW1hZ2VkKGhwX2xvc3Q6IGZsb2F0KSAgICAgIyBwaWVtLiBrYW1lcmFzIHRyxKtjxJPFoWFuYQorIHNpZ25hbCB4cF9jaGFuZ2VkKHhwOiBpbnQsIG5lZWRlZDogaW50KSAgICMgWFAgam9zbGEga2xhdXPEgXMKKyBzdGFydChjaGFyYWN0ZXI6IENoYXJhY3RlckRhdGEpICAgICMgU3RhdHMgbm8gYmFzZV9zdGF0cywgcGlldmllbm8gcGVya3MsIGllZG9kIHPEgWt1bWEgaWVyb2NpCisgYWRkX3hwKGFtb3VudDogaW50KSAgICAgICAgICAgICAgICAjIHZhciByYWlkxKt0IEV2ZW50cy5sZXZlbF91cAotIF9waHlzaWNzX3Byb2Nlc3MoZGVsdGEpICAgICAgICAgICAgIyBrdXN0xKtiYSArIGllcmFrc3RhIEdhbWUucGxheWVyX3Bvc2l0aW9uCi0gX29uX3N0YXRzX2NoYW5nZWQoc3RhdDogU3RhdC5JZCkgICAjIHBpZW0uIE1PVkVfU1BFRUQgbWFpbsSrasSBcyA9PiBqYXVucyDEgXRydW1zCi0gX3Rha2VfY29udGFjdF9kYW1hZ2UoKSAgICAgICAgICAgICAjIGJvasSBanVtaSBubyBwaWVza8SBcmllbmEsIHRhZCBpLWZyYW1lcwpgYGA="></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="615eed1de7c4d986" style="transform: translate(4240px, 2050px); width: 820px; height: 680px; --canvas-color: #53dfdd;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIFBsYXllckNhbWVyYQpgQ2FtZXJhMkRgCgotLS0KCioqS2FzOioqIGthbWVyYSwga2FzIHNla28gc3DEk2zEk3TEgWphbS4KKipLxIFwxJNjOioqIGVrcsSBbmEgdHLEq2PEk8WhYW5hIGxpZWsgdHLEgXDEq2p1bWllbSBqdXN0aWVzIHNwxJNjxKtnaWVtLiBUxIEgZHrEq3ZvIGthbWVyxIEsIHTEgXDEk2MgbmV2aWVuYW0gY2l0YW0gcGFyIHRvIG5hdiBqxIF6aW5hLgoqKlV6bWFuxKtidToqKiBrYW1lcmFzIHpvb20gbWFpbmEgcmFkxKvFoWFuYXMgZ3JlZHplbmEgaXptxJNydS4KCi0tLQoKYGBgZ2RzY3JpcHQKLSBfc2hha2U6IGZsb2F0ICAgIyBwYcWhcmVpesSTamFpcyB0csSrY8STxaFhbmFzIHN0aXBydW1zLCBkemllc3Qga2F0csSBIGthZHLEgQpgYGAKCi0tLQoKYGBgZ2RzY3JpcHQKKyBzaGFrZShzdHJlbmd0aDogZmxvYXQpICAgIyBpenNhdWMgcMSTYyBsaWVsaWVtIHRyxIFwxKtqdW1pZW0gLyBrYWQgc3DEk2zEk3TEgWp1IGlldmFpbm8KYGBg"></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="a42e18c131c6a9a1" style="transform: translate(3240px, 3240px); width: 1000px; height: 720px; --canvas-color: #53dfdd;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIEludmVudG9yeQpgTm9kZWAKCi0tLQoKKipLYXM6Kiogdmlzcywga2FzIHNwxJNsxJN0xIFqYW0gcGllZGVyIMWhYWrEgSBzcMSTbGVzIHJlaXrEky4KKipLxIFwxJNjOioqIHZpZW5hIHZpZXRhLCBrYXMgemluYSAia2FzIG1hbiBpciB1biBrxIFkxIEgbMSrbWVuxKsiLCBsYWkgbMSrbWXFhmEga8SBcHVtYSBpenbEk2xuZSB2YXIgdG8gcGFqYXV0xIF0LgoKLS0tCgpgYGBnZHNjcmlwdAorIE1BWF9TTE9UUzogaW50ICQgICAgICAgICAgICAgICAgICAgIyBjaWsgaWVyb8SNdSAvIHBhc8Srdm8gc3DEk2p1IHZhciBixat0CisgdXBncmFkZV9wb29sOiBBcnJheVtVcGdyYWRlRGF0YV0gICAjIHZpc3MsIGtvIHZhciBwaWVkxIF2xIF0CisgcGFzc2l2ZXM6IEFycmF5W1Bhc3NpdmVJbnN0YW5jZV0KYGBgCgotLS0KCmBgYGdkc2NyaXB0CisgYWRkX3VwZ3JhZGUoZGF0YTogVXBncmFkZURhdGEpICAgICAjIGphdW5zID0+IGl6dmVpZG8gaW5zdGFuY2ksIGphdSBpciA9PiBsZXZlbF91cCgpCisgbGV2ZWxfb2YoZGF0YTogVXBncmFkZURhdGEpIGludCAgICAjIDAgPSBuZXBpZWRlcgorIHJvbGxfb2ZmZXJzKGNvdW50OiBpbnQsIGx1Y2s6IGZsb2F0KSBBcnJheVtVcGdyYWRlRGF0YV0gICAjIHN2xJNydHMgcMSTYyByYXJpdHkgdW4gTFVDSywgYmV6IGR1Ymxpa8SBdGllbQpgYGA="></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="bcfae751ebb8d363" style="transform: translate(4320px, 3240px); width: 760px; height: 960px; --canvas-color: #53dfdd;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIEFiaWxpdHlJbnN0YW5jZQpgTm9kZSDCtyBpenZlaWRvdHMga2F0cmFpIHNwxJNsZXMgcmVpemVpYAoKLS0tCgoqKkthczoqKiBUQVZBIGllcm/EjWEga29waWphIMWgQUrEgCBzcMSTbGVzIHJlaXrEkzogdMSBIGzEq21lbmlzLCBjb29sZG93biB1biBzYXZpIHNrYWl0xLxpLgoqKkvEgXDEk2M6KiogcmVjZXB0ZSAoQWJpbGl0eURhdGEpIGlyIGtvcMSrZ2E7IHZpc3MsIGthcyBtYWluxIFzIHNwxJNsZXMgbGFpa8SBLCBkesSrdm8gxaFlaXQuIFRvIGl6dmVpZG8gbm8gamF1bmEga2F0csSBIHJlaXrEkywgdMSBcMSTYyBrxLzFq2RhICJvdHLEgSBzcMSTbGUgc8SBa2FzIDUuIGzEq21lbsSrIiBuZXZhciBub3Rpa3QuCgotLS0KCmBgYGdkc2NyaXB0CisgZGF0YTogQWJpbGl0eURhdGEgICAgICAgICAgICAjIHJlY2VwdGUgKHRpa2FpIGxhc8SBbWEpCisgbGV2ZWw6IGludCAgICAgICAgICAgICAgICAgICAjIHPEgWthcyBhciAxCisgc3RhdHM6IFN0YXRzICAgICAgICAgICAgICAgICAjIHNhdmkgc2thaXTEvGk6IGLEgXplICsgbMSrbWXFhnUgc2/EvGkKKyBwbGF5ZXJfc3RhdHM6IFN0YXRzICAgICAgICAgICMga29wxKtnYSBhdHNhdWNlIHV6IHNwxJNsxJN0xIFqYSBza2FpdMS8aWVtCi0gX2Nvb2xkb3duX2xlZnQ6IGZsb2F0Ci0gX2JlaGF2aW9yOiBBYmlsaXR5QmVoYXZpb3IgICAjIGl6dmVpZG90YSBubyBkYXRhLmJlaGF2aW9yCmBgYAoKLS0tCgpgYGBnZHNjcmlwdAorIGlzX21heGVkKCkgYm9vbAorIGxldmVsX3VwKCkgICAgICAgICAgICAgICAgIyBwaWV2aWVubyBsZXZlbHNbbGV2ZWwgLSAxXS5tb2RpZmllcnMgcGllIHN0YXRzCisgZGFtYWdlKCkgZmxvYXQgICAgICAgICAgICAjIHNwxJNqYXMgTUlHSFQgw5cgc3DEk2zEk3TEgWphIE1JR0hUCisgY29vbGRvd24oKSBmbG9hdCAgICAgICAgICAjIHNwxJNqYSDDlyBzcMSTbMSTdMSBanMKKyBhbW91bnQoKSBpbnQgICAgICAgICAgICAgICMgc3DEk2phICsgc3DEk2zEk3TEgWpzIChzYXNrYWl0YSEpCisgYXJlYSgpIGZsb2F0CisgZHVyYXRpb24oKSBmbG9hdAotIF9waHlzaWNzX3Byb2Nlc3MoZGVsdGEpICAgIyBza2FpdGEgY29vbGRvd24sIHRhZCBfYmVoYXZpb3IuZmlyZSgpCmBgYAojYXRrxIFydG90YS1pem1hbnRvxaFhbmE="></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="a9726813f7d07ab4" style="transform: translate(5440px, 2050px); width: 780px; height: 980px; --canvas-color: #fb464c;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIEVuZW15CmBBcmVhMkQgwrcgZW50aXRpZXMvZW5lbXkvZW5lbXkudHNjbmAKYGxheWVyIDIgKGVuZW15KSDCtyBtYXNrIG5vbmVgCgotLS0KCioqS2FzOioqIHZpZW5zIHByZXRpbmlla3MsIGthcyBkemVuYXMgcGFrYcS8IHNwxJNsxJN0xIFqYW0uIFZpc2kgcHJldGluaWVrdSB0aXBpIGxpZXRvIMWhbyBwYcWhdSBhaW51LCBrbyBpZXN0YXRhIHTEgSBFbmVteURhdGEuCioqS8SBcMSTYzoqKiDFoW8gbXVtcyBpciBTSU1USUVNLCB0xIFwxJNjIGthdHJhIGl6dsSTbGUgdGUgaXIgbMSTdMSBa8SBLCBrYXMgc3RyxIFkxIE6IEFyZWEyRCBuZXZpcyBDaGFyYWN0ZXJCb2R5MkQsIHBvc2l0aW9uICs9IG5ldmlzIG1vdmVfYW5kX3NsaWRlKCksIHVuIGthdHJhbSBzYXZzIG3Ek3LEt2EgcHVua3RzIChub2LEq2RlKSwgbGFpIHByZXRpbmlla2kgbmVzYWtyxIFqYXMga2F1ZHrEky4KCi0tLQoKYGBgZ2RzY3JpcHQKKyBkYXRhOiBFbmVteURhdGEgICAgICAgICAgICAjIGvEgWRzIHByZXRpbmlla3MgdGFzIGlyCisgaGVhbHRoOiBIZWFsdGggICAgICAgICAgICAgIyB0xIEgcGF0aSBrb21wb25lbnRlIGvEgSBzcMSTbMSTdMSBamFtCi0gX29mZnNldDogVmVjdG9yMiAgICAgICAgICAgIyBzYXZzIHB1bmt0cyBhcCBzcMSTbMSTdMSBanUgKG5hdiBrYXVkemVzKQotIF9zcGVlZDogZmxvYXQgICAgICAgICAgICAgICMgZGF0YS5zcGVlZCDDlyBkaWZmaWN1bHR5Ci0gX3Nwcml0ZTogU3ByaXRlMkQgICAgICAgICAgIyBrZcWhb3RzIGFyIEBvbnJlYWR5Ci0gX3NoYXBlOiBDb2xsaXNpb25TaGFwZTJEICAgIyByxIFkaXVzcyBubyBkYXRhCmBgYAoKLS0tCgpgYGBnZHNjcmlwdAorIHNpZ25hbCBmaW5pc2hlZCgpICAgICAgICAgICAgICAgICAgIyAiZXNtdSBnYWzEgSI6IHDFq2xzIHRvIHBhxYZlbSBhdHBha2HEvAorIGFjdGl2YXRlKGRhdGE6IEVuZW15RGF0YSwgcG9zaXRpb246IFZlY3RvcjIpICAgIyBpZXN0YXRhIFZJU1UgxaFlaXQKKyByZXNldCgpICAgICAgICAgICAgICAgICAgICAgICAgICAgICMgc2FrxIFydG9qYXMgcGlybXMgYWl6bWlnxaFhbmFzCi0gX3BoeXNpY3NfcHJvY2VzcyhkZWx0YSkgICAgICAgICAgICAjIHBvc2l0aW9uICs9IHV6IHBsYXllcl9wb3NpdGlvbiArIF9vZmZzZXQKLSBfb25faGVhbHRoX2RpZWQoKSAgICAgICAgICAgICAgICAgICMgRXZlbnRzLmVuZW15X2RpZWQsIHRhZCBmaW5pc2hlZApgYGAKI3ZlaWt0c3DEk2phICNkYXRp"></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="b3143432c5d81688" style="transform: translate(6300px, 2050px); width: 760px; height: 680px; --canvas-color: #fb464c;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIEJvc3MKYEFyZWEyRCDCtyBib3NzLnRzY24gwrcgbmF2IHDFq2zEgWAKYGxheWVyIDIgKGVuZW15KWAKCi0tLQoKKipLYXM6KiogbGllbGFpcyBwcmV0aW5pZWtzLCBrYXMgcGFyxIFkxIFzIGJvc3NfdGltZSBicsSrZMSrLgoqKkvEgXDEk2M6KiogdGFzIHJvZGFzIHZpZW5yZWl6IHNwxJNsZXMgcmVpesSTLCB0xIFwxJNjIHDFq2xzIG5la28gbmVkb2QuIFRhbSBpciBzYXZzIHNrcmlwdHMsIG5ldmlzIGRhdHUgc2lzdMSTbWEgKHRhcyBpciB2aWVucmVpesSTanMpLCBiZXQgSGVhbHRoIHRhcyB0b23Ek3IgaXptYW50byBhdGvEgXJ0b3RpLgoKLS0tCgpgYGBnZHNjcmlwdAorIGhlYWx0aDogSGVhbHRoICAgIyB0xIEgcGF0aSBrb21wb25lbnRlLCB0cmXFoWFpcyBsaWV0b3TEgWpzCmBgYAoKLS0tCgpgYGBnZHNjcmlwdAorIHNpZ25hbCBkZWZlYXRlZCgpICAgIyBNYWluIGtsYXVzxIFzID0+IHV6dmFyYQpgYGA="></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="e6f0d4bb008f1dde" style="transform: translate(6280px, 3120px); width: 760px; height: 680px; --canvas-color: #fb464c;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIFN0YXRlTWFjaGluZQpgTm9kZWAKCi0tLQoKKipLYXM6KiogdmllbmxhaWt1cyBkYXJiaW5hIHRpZcWhaSB2aWVudSBTdGF0ZSB1biBwxIFyc2zEk2R6IHN0YXJwIHRpZW0uCioqS8SBcMSTYzoqKiBib3NzIGFyIHZhaXLEgWvEgW0gZsSBesSTbSBrxLzFq3N0IHBhciBtYXppZW0sIGF0c2V2acWhxLdpZW0gc3TEgXZva8S8aWVtLCBuZXZpcyB2aWVudSBtaWx6xKtndSBpZi9lbHNlLiBUbyB2YXIgYXRrxIFydG90aSBpem1hbnRvdCBqZWJrdXJhbSBuxIFrYW1hamFtIGVsaXRlcyBwcmV0aW5pZWthbS4KCi0tLQoKYGBgZ2RzY3JpcHQKKyBjdXJyZW50X3N0YXRlOiBTdGF0ZQpgYGAKCi0tLQoKYGBgZ2RzY3JpcHQKKyB0cmFuc2l0aW9uX3RvKHN0YXRlX25hbWU6IFN0cmluZ05hbWUpICAgIyB2ZWNhamFtIGV4aXQsIGphdW5hamFtIGVudGVyCmBgYAojYXRrxIFydG90YS1pem1hbnRvxaFhbmE="></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="5ba9c4c5085d5168" style="transform: translate(5440px, 3120px); width: 760px; height: 500px; --canvas-color: #fb464c;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIFN0YXRlCmBOb2RlIMK3IHZpZW5zIGLEk3JucyBrYXRyYW0gYm9zYSBzdMSBdm9rbGltYAoKLS0tCgoqKkthczoqKiB2aWVuYSBib3NhIHV6dmVkxKtiYSAoZHplbmFzIHBha2HEvCwgbWV0YXMgdmlyc8WrLCBpenNhdWMgcGFsxKtndXPigKYpLgoqKkvEgXDEk2M6Kioga2F0cnMgc3TEgXZva2xpcyBpciBtYXpzIGZhaWxzLCBrYXMgemluYSB0aWthaSBwYXIgc2V2aS4KCi0tLQoKYGBgZ2RzY3JpcHQKKyBlbnRlcigpICAgICAgICAgICAgICAgICAjIHPEgWsgxaFvIHV6dmVkxKtidQorIGV4aXQoKSAgICAgICAgICAgICAgICAgICMgc2Frb3BqIHDEk2Mgc2V2aXMKKyBwaHlzaWNzX3VwZGF0ZShkZWx0YSkgICAjIGRhcmJzIGthdHLEgSBrYWRyxIEsIGthbcSTciBzdMSBdm9rbGlzIGFrdMSrdnMKYGBg"></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="0c33d3a9c29242e0" style="transform: translate(80px, 4630px); width: 760px; height: 600px; --canvas-color: #44cf6e;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIFBvb2xhYmxlCmBsxKtndW1zIChuZXZpcyBrbGFzZSEpYAoKLS0tCgoqKkthczoqKiBzb2zEq2p1bXMsIGtvIGlldsSTcm8ga2F0cmEgcMWrbGEgYWluYS4gUG9vbGFibGUgZmFpbGEsIGtvIHBhcGxhxaFpbsSBdCwgbmF2LgoqKkvEgXDEk2M6KiogbcWrc3UgcMWrbGEgYWluxIFtIGrEgXBhcGxhxaFpbmEgREHFvcSAREkgZHppbsSTamEgbWV6Z2xpIChBcmVhMkQsIEdQVVBhcnRpY2xlczJELCBBdWRpb1N0cmVhbVBsYXllcjJELCBOb2RlMkQpLiBHRFNjcmlwdCBhdMS8YXVqIHRpa2FpIHZpZW51IGBleHRlbmRzYCwgdMSBcMSTYyB0xIFtIG5ldmFyIGLFq3Qga29wxKtnYSB2ZWPEgWtrbGFzZS4gVMSBIHZpZXTEgSB0xIFtIHZpc8SBbSBpciDFoWllIHRyxKtzIGxvY2VrxLxpLgoKLS0tCgpgYGBnZHNjcmlwdAorIHNpZ25hbCBmaW5pc2hlZCgpICAgIyAiZXNtdSBnYWzEgSI7IGZpemlrYXMgc2lnbsSBbG9zIHJhaWRpIGFyIGNhbGxfZGVmZXJyZWQKKyBsYXVuY2goLi4uKSAgICAgICAgICMgaWVzdGF0YSBWSVNVIMWhZWl0IChfcmVhZHkgaXpwaWxkxIFzIHRpa2FpIHZpZW5yZWl6ISkKKyByZXNldCgpICAgICAgICAgICAgICMgc2FrxIFydG9qYXMgcGlybXMgYWl6bWlnxaFhbmFzCmBgYAojbMSrZ3Vtcw=="></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="2db7327337651ed6" style="transform: translate(920px, 4630px); width: 820px; height: 880px; --canvas-color: #44cf6e;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIFByb2plY3RpbGUKYEFyZWEyRCDCtyBlbnRpdGllcy9wcm9qZWN0aWxlL3Byb2plY3RpbGUudHNjbmAKYGxheWVyIDMgKHBsYXllcl9wcm9qZWN0aWxlKSDCtyBtYXNrIDIgKGVuZW15KWAKCi0tLQoKKipLYXM6KiogdmllbmEgbG9kZSAvIG1hxKNpc2tzIMWhxIF2acWGxaEuCioqS8SBcMSTYzoqKiB2aXNiaWXFvsSBayByYWTEq3RhaXMgb2JqZWt0cyBzcMSTbMSTLCB0xIFwxJNjIHRhcyBpciBwxatsxIEuIFRhcyBpciBBcmVhMkQsIGpvIHRhbSBqxIFwYW1hbmEgcHJldGluaWVraS4KCi0tLQoKYGBgZ2RzY3JpcHQKLSBfdmVsb2NpdHk6IFZlY3RvcjIKLSBfZGFtYWdlOiBmbG9hdCAgICAgICAjIGlla29wxJN0cyDFocSBdmllbmEgYnLEq2TEqywgdsSTbMSBayBuZWthZCBuZW1la2zEkwotIF9waWVyY2VfbGVmdDogaW50ICAgICMgY2F1ciBjaWsgcHJldGluaWVraWVtIHbEk2wgdmFyIGl6bGlkb3QKLSBfbGlmZV9sZWZ0OiBmbG9hdCAgICAjIHRhaW1lcmlzIGzEq2R6IGl6enXFoWFuYWkKYGBgCgotLS0KCmBgYGdkc2NyaXB0Cisgc2lnbmFsIGZpbmlzaGVkKCkKKyBsYXVuY2gocG9zaXRpb24sIGRpcmVjdGlvbiwgZGFtYWdlLCBzcGVlZCwgcGllcmNlKSAgICMgYXRpZXN0YXRhIFZJU1UKKyByZXNldCgpCi0gX3BoeXNpY3NfcHJvY2VzcyhkZWx0YSkgICAgICAgICAgICAjIHBvc2l0aW9uICs9IHZlbG9jaXR5LCBza2FpdGEgZHrEq3ZlcyBsYWlrdQotIF9vbl9hcmVhX2VudGVyZWQoYXJlYTogQXJlYTJEKSAgICAgIyBIZWFsdGgudGFrZV9kYW1hZ2UsIHBpZXJjZS0tLCB2YXJixat0IGZpbmlzaGVkCmBgYAojbMSrZ3VtcyAjdmVpa3RzcMSTamE="></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="ba6556f5fdcdb580" style="transform: translate(1820px, 4630px); width: 760px; height: 860px; --canvas-color: #44cf6e;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIFhwR2VtCmBBcmVhMkQgwrcgZW50aXRpZXMvcGlja3Vwcy94cF9nZW0udHNjbmAKYGxheWVyIDUgKHBpY2t1cCkgwrcgbWFzayAxIChwbGF5ZXIpYAoKLS0tCgoqKkthczoqKiBrcmlzdMSBbHMsIGtvIG5vbWV0IHByZXRpbmlla3MuIEthZCB0YXMgbm9uxIFrIHNwxJNsxJN0xIFqYSBtYWduxJN0YSB6b27EgSwgdGFzIGxpZG8gcGllIHNwxJNsxJN0xIFqYS4KKipLxIFwxJNjOioqIHNpbXRpZW0gZ3XEvCB1eiB6ZW1lcywgdMSBcMSTYyB0YXMgaXIgcMWrbMSBLiBUYXMgcmVkeiB0aWthaSAxLiBzbMSBbmksIHTEgXDEk2MgdGFzIG5la2FkIG5lcMSBcmJhdWRhIHByZXRpbmlla3VzLgoKLS0tCgpgYGBnZHNjcmlwdAorIHZhbHVlOiBpbnQgICAgICAgICMgY2lrIFhQIGRvZCAocMSTYyBhcHZpZW5vxaFhbmFzIHZhaXLEgWspCi0gX3BsYXllcjogUGxheWVyICAgIyBpZXN0YXRhLCBrYWQgbWFnbsSTdHMgdG8gbm/Et2VyCmBgYAoKLS0tCgpgYGBnZHNjcmlwdAorIHNpZ25hbCBmaW5pc2hlZCgpCisgbGF1bmNoKHBvc2l0aW9uLCB2YWx1ZSkKKyByZXNldCgpCi0gX3BoeXNpY3NfcHJvY2VzcyhkZWx0YSkgICAgICAgICAgICAjIGxpZG8gcGllIHNwxJNsxJN0xIFqYSwga2FkIG5vxLdlcnRzCi0gX29uX2FyZWFfZW50ZXJlZChtYWduZXQ6IEFyZWEyRCkgICAjIG1hZ27Ek3RzIHBpZXNrxIFyxIFzOiBzxIFrIGxpZG90CmBgYAojbMSrZ3VtcyAjdmVpa3RzcMSTamE="></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="9dc79ef5289a38ea" style="transform: translate(80px, 5600px); width: 760px; height: 700px; --canvas-color: #44cf6e;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIERhbWFnZU51bWJlcgpgTm9kZTJEIMK3IGRhbWFnZV9udW1iZXIudHNjbmAKCi0tLQoKKipLYXM6KiogcGVsZG/FoWFpcyAiMTIiLCBrYXMgcGFyxIFkxIFzIHDEk2MgdHLEgXDEq2p1bWEuCioqS8SBcMSTYzoqKiBkZXNtaXRpZW0gc2VrdW5kxJMsIHTEgXDEk2MgdGFzIGlyIHDFq2zEgS4gVGFzIGlyIHRpa2FpIE5vZGUyRCwgam8gdGFzIG5la2FkIG5lc2FkdXJhcy4KCi0tLQoKYGBgZ2RzY3JpcHQKLSBfbGFiZWw6IExhYmVsICAgIyBMYWJlbCBrYXRyYW0gc2thaXRsaW0gaXIgZMSBcmdzLCB0xIFwxJNjIGxpbWl0cwpgYGAKCi0tLQoKYGBgZ2RzY3JpcHQKKyBzaWduYWwgZmluaXNoZWQoKQorIGxhdW5jaChwb3NpdGlvbiwgYW1vdW50KQorIHJlc2V0KCkKYGBgCiNsxKtndW1z"></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="f06da70776de5c15" style="transform: translate(920px, 5600px); width: 760px; height: 560px; --canvas-color: #44cf6e;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIEhpdEVmZmVjdApgR1BVUGFydGljbGVzMkQgwrcgaGl0X2VmZmVjdC50c2NuYAoKLS0tCgoqKkthczoqKiBkemlya3N0ZcS8dSB1emxpZXNtb2p1bXMgcMSTYyB0csSBcMSranVtYS4KKipLxIFwxJNjOioqIHRhcyBJUiBkYcS8acWGdSBzaXN0xJNtYSwgdMSBcMSTYyB0YW0gasSBcGFwbGHFoWluYSBHUFVQYXJ0aWNsZXMyRC4gVGllxaFpIHTEgXDEk2MgdGFzIG5ldmFyIHBhcGxhxaFpbsSBdCBhcsSrICJQb29sYWJsZSIga2xhc2kuCgotLS0KCmBgYGdkc2NyaXB0Cisgc2lnbmFsIGZpbmlzaGVkKCkKKyBsYXVuY2gocG9zaXRpb24pICAgICMgcGFsYWnFviBkYcS8acWGYXMgbm8gamF1bmEKKyByZXNldCgpCmBgYAojbMSrZ3Vtcw=="></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="ba57b67e2c50f2cd" style="transform: translate(1760px, 5600px); width: 760px; height: 560px; --canvas-color: #44cf6e;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIFNmeFBsYXllcgpgQXVkaW9TdHJlYW1QbGF5ZXIyRCDCtyBzZnhfcGxheWVyLnRzY25gCgotLS0KCioqS2FzOioqIHZpZW5hIHNrYcWGYSwga2FzIHNrYW4ga2F1dCBrdXIgc3DEk2xlcyBwYXNhdWzEky4KKipLxIFwxJNjOioqIHRhcyBJUiBza2HFhmFzIGF0c2thxYZvdMSBanMsIHTEgXDEk2MgdGFtIGrEgXBhcGxhxaFpbmEgQXVkaW9TdHJlYW1QbGF5ZXIyRC4gVGFzIGlyIHDFq2zEgSwgdW4gdmllbmxhaWt1cyBza2Fub8WhbyBza2HFhnUgc2thaXR1IGllcm9iZcW+byBGeFNwYXduZXIuCgotLS0KCmBgYGdkc2NyaXB0Cisgc2lnbmFsIGZpbmlzaGVkKCkgICAgICAgICAgICAgICAgICAjIEdvZG90IHBhxaFhICJmaW5pc2hlZCIgZGVyIGzEq2d1bWFtIQorIGxhdW5jaChzdHJlYW06IEF1ZGlvU3RyZWFtLCBwb3NpdGlvbikKKyByZXNldCgpCmBgYAojbMSrZ3Vtcw=="></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="4f352e1dae551269" style="transform: translate(3240px, 4630px); width: 760px; height: 680px; --canvas-color: #e9973f;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIEFiaWxpdHlCZWhhdmlvciAqCmBhYnN0cmFjdCDCtyBOb2RlMkRgCgotLS0KCioqS2FzOioqIEvEgCBpZXJvY2lzIGRhcmJvamFzLiBLYXRycyBpZXJvxI1hIHZlaWRzIGlyIGFpbmEsIGthcyBwYXBsYcWhaW5hIMWhbyBrbGFzaS4KKipLxIFwxJNjOioqIGluc3RhbmNlIHRpa2FpIHNha2EgIsWhYXVqIHRhZ2FkIiwgYmV0IHV6dmVkxKtiYSBpemxlbWosIGvEgSB0YXMgaXpza2F0xIFzLiBUZSBtYW50b8WhYW5hIHN0csSBZMSBLCBqbyBrYXRyYSB1enZlZMSrYmEgaXIgTm9kZTJELCB1biB0xIFzIHZpc2FzIGlyIG3Fq3N1LgoKLS0tCgpgYGBnZHNjcmlwdAorIGFiaWxpdHk6IEFiaWxpdHlJbnN0YW5jZSAgICMgbm8ga3VyaWVuZXMgbGFzxKt0IHNrYWl0xLx1cwpgYGAKCi0tLQoKYGBgZ2RzY3JpcHQKKyBmaXJlKCkgKiAgICMga2F0cnMgYsSTcm5zIGl6bGVtaiwga28gbm96xKttxJMgIsWhYXV0IgpgYGAKI2F0a8SBcnRvdGEtaXptYW50b8WhYW5h"></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="cf4f05b3985e887b" style="transform: translate(4080px, 4630px); width: 800px; height: 740px; --canvas-color: #e9973f;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIFByb2plY3RpbGVCZWhhdmlvcgpgTm9kZTJEIMK3IHByb2plY3RpbGVfYmVoYXZpb3IudHNjbmAKCi0tLQoKKipLYXM6KiogxaFhdWogxaHEgXZpxYZ1cyB1eiB0dXbEgWtvIHByZXRpbmlla3UuCioqS8SBcMSTYzoqKiB0YXMgYXRjZXJhcyBzYXZ1IG3Ek3LEt2kgdW4gbWVrbMSTIG5vIGphdW5hIHRpa2FpIGlrIHDEk2MgfjAsMjUgcy4gVGFzIGlyIHByZXplbnTEgWNpamFzIDE1w5cgcGHEgXRyaW7EgWp1bXMuCgotLS0KCmBgYGdkc2NyaXB0CisgcHJvamVjdGlsZV9zY2VuZTogUGFja2VkU2NlbmUKLSBfdGFyZ2V0OiBFbmVteSAgICAgICAgICAgICAgICAgICMga2XFoW90YSBhdGJpbGRlCi0gX3Jlc2Nhbl9sZWZ0OiBmbG9hdCAgICAgICAgICAgICAjIG5lamF1xaFpIDAsMuKAkzAsMyBzLCBsYWkgdmlzaSBuZW1la2zEkyB2aWVubGFpa3VzCmBgYAoKLS0tCgpgYGBnZHNjcmlwdAorIGZpcmUoKSAgICAgICAgICAgICAgICAgICMgUG9vbHMudGFrZSArIGxhdW5jaCwgc2thaXTEvGkgaWVrb3DEk3RpIMWhxIF2acWGxIEKLSBfZmluZF9uZWFyZXN0KCkgRW5lbXkgICAjIGTEgXJnxIEgbWVrbMSTxaFhbmEKYGBgCiN2ZWlrdHNwxJNqYQ=="></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="42f284713564b0ca" style="transform: translate(3240px, 5460px); width: 840px; height: 720px; --canvas-color: #e9973f;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIE9yYml0QmVoYXZpb3IKYE5vZGUyRCDCtyBvcmJpdF9iZWhhdmlvci50c2NuYAoKLS0tCgoqKkthczoqKiBhc21lxYZpLCBrYXMgcmnFhsS3byBhcCBzcMSTbMSTdMSBanUuCioqS8SBcMSTYzoqKiBjaXRzIGllcm/EjWEgdmVpZHMgbm8gdMSBcyBwYcWhYXMgYsSBemVzLiBLYXRyYW0gcHJldGluaWVrYW0gdmFqYWcgc2F2dSB0csSBcMSranVtdSBjb29sZG93biwgY2l0xIFkaSB2aWVucyBwcmV0aW5pZWtzIHNhxYZlbSA2MCB0csSBcMSranVtdXMgc2VrdW5kxJMuCgotLS0KCmBgYGdkc2NyaXB0Ci0gX2JsYWRlczogQXJyYXlbQXJlYTJEXQotIF9uZXh0X2hpdDogRGljdGlvbmFyeVtpbnQsIGZsb2F0XSAgIyBwcmV0aW5pZWthIGlkID0+IG7EgWthbcSBIGF0xLxhdXTEgSB0csSBcMSranVtYSBsYWlrcwpgYGAKCi0tLQoKYGBgZ2RzY3JpcHQKKyBmaXJlKCkgICAgICAgICAgICAgICAgICAgICAgICAgICAgICMgaXp2ZWlkbyBhc21lxYZ1cyAvIG1haW5hIHRvIGl6bcSTcnUKLSBfb25fYmxhZGVfYXJlYV9lbnRlcmVkKGFyZWE6IEFyZWEyRCkKYGBgCiN2ZWlrdHNwxJNqYQ=="></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="0aa668a3fc8f8b3d" style="transform: translate(4160px, 5460px); width: 840px; height: 720px; --canvas-color: #e9973f;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIEF1cmFCZWhhdmlvcgpgTm9kZTJEIMK3IGF1cmFfYmVoYXZpb3IudHNjbmAKCi0tLQoKKipLYXM6KiogYXIgaW50ZXJ2xIFsdSAodGljaykgaWV2YWlubyB2aXN1IGFwbMSrIGFwIHNwxJNsxJN0xIFqdS4KKipLxIFwxJNjOioqIHTEgXMgY2VuYSBhdWcgbMSrZHogYXIgcHJldGluaWVrdSBza2FpdHUgYXBsxKssIHTEgXDEk2MgdMSBIGRhcmJvamFzIGFyIHRhaW1lcmkgdW4gaXprbGllZMSTIGRhcmJ1IHBhIGthZHJpZW0uCioqVXptYW7Eq2J1OioqIGBnZXRfb3ZlcmxhcHBpbmdfYXJlYXMoKWAga2F0csSBIGl6c2F1a3VtxIEgaXp2ZWlkbyBqYXVudSBtYXPEq3Z1LgoKLS0tCgpgYGBnZHNjcmlwdAotIF9hcmVhOiBBcmVhMkQgICAgICAgICAgICAgICAgICAgICAgIyByxIFkaXVzcyBubyBhcmVhKCkKLSBfbmV4dF9oaXQ6IERpY3Rpb25hcnlbaW50LCBmbG9hdF0gICMgcHJldGluaWVrYSBpZCA9PiBuxIFrYW3EgSBhdMS8YXV0xIEgdHLEgXDEq2p1bWEgbGFpa3MKYGBgCgotLS0KCmBgYGdkc2NyaXB0CisgZmlyZSgpICAgIyB2aWVucyBib2rEgWp1bXUgdGljawpgYGAKI3ZlaWt0c3DEk2ph"></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text " data-node-id="584e030173130884" style="transform: translate(5440px, 4630px); width: 760px; height: 800px; ">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIEhVRApgQ29udHJvbCDCtyB1aS9odWQudHNjbmAKCi0tLQoKKipLYXM6KiogSFAgam9zbGEsIFhQIGpvc2xhLCBzcMSTbGVzIHRhaW1lcmlzLgoqKkvEgXDEk2M6KiogdGFzIHRpa2FpIFLEgERBLiBDaXRpIGl6c2F1YyB0xIEgbWV0b2RlcyAoaXpzYXVrdW1pIHV6IGxlanUpLCB1biBwYXRzIHRhcyBuZWthZCBuZWxhc2Egc3DEk2xlcyBzdMSBdm9rbGkuCgotLS0KCmBgYGdkc2NyaXB0Ci0gX2hwX2JhcjogUHJvZ3Jlc3NCYXIKLSBfeHBfYmFyOiBQcm9ncmVzc0JhcgotIF90aW1lX2xhYmVsOiBMYWJlbAotIF9zdGF0c19wYW5lbDogU3RhdHNTY3JlZW4gICAjIGVrcsSBbmEgbWFsxIEKYGBgCgotLS0KCmBgYGdkc2NyaXB0Cisgc2V0X2hlYWx0aChjdXJyZW50OiBmbG9hdCwgbWF4X2hlYWx0aDogZmxvYXQpICAgIyBubyBIZWFsdGguY2hhbmdlZAorIHNldF94cCh4cDogaW50LCBuZWVkZWQ6IGludCkgICAgICAgIyBubyBQbGF5ZXIueHBfY2hhbmdlZAorIHNldF90aW1lKHNlY29uZHM6IGZsb2F0KSAgICAgICAgICAgIyBubyBNYWluCisgc2V0X3N0YXRzX3BhbmVsKHZpc2libGU6IGJvb2wpICAgICAjIG5vIEdhbWUuc2hvd19zdGF0c19wYW5lbApgYGA="></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text " data-node-id="36ec7d4594d5c8d9" style="transform: translate(6360px, 5520px); width: 940px; height: 820px; ">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIExldmVsVXBNZW51CmBDb250cm9sIMK3IHVpL2xldmVsX3VwX21lbnUudHNjbmAKYHByb2Nlc3NfbW9kZSA9IEFMV0FZU2AKCi0tLQoKKipLYXM6KiogZWtyxIFucyAiaXp2xJNsaWVzIDEgbm8gMyIuCioqS8SBcMSTYzoqKiB0YXMgYXB0dXIgc3DEk2xpIHVuIHByYXNhIEludmVudG9yeSBwaWVkxIF2xIFqdW11cy4gUGF1emVzIGxhaWvEgSB0YXMgdHVycGluYSBkYXJib3RpZXMsIGpvIHByb2Nlc3NfbW9kZSA9IEFMV0FZUy4KKipVem1hbsSrYnU6KiogZGl2aSBsxKttZcWGYSBrxIFwdW1pIHZpZW7EgSBrYWRyxIEgPT4gbGllYyB0b3MgcmluZMSBLgoKLS0tCgpgYGBnZHNjcmlwdAorIGludmVudG9yeTogSW52ZW50b3J5ICAgICAgICAgIyBubyBrdXJpZW5lcyBuxIFrIHBpZWTEgXbEgWp1bWkKLSBfcGVuZGluZzogaW50ICAgICAgICAgICAgICAgICMgbMSrbWXFhmEga8SBcHVtaSwga2FzIHbEk2wgZ2FpZGEKLSBfc3RhdHNfc2NyZWVuOiBTdGF0c1NjcmVlbiAgICMgcsSBZMSrdMSBamkgYmxha3VzIGthcnTEq3TEk20KYGBgCgotLS0KCmBgYGdkc2NyaXB0Ci0gX29uX2xldmVsX3VwKGxldmVsOiBpbnQpICAgICAgICAgICAjIG5vIEV2ZW50cwotIF9vcGVuKCkgICAgICAgICAgICAgICAgICAgICAgICAgICAgIyBwYXV6ZSArIDMga2FydMSrdGVzICsgcsSBZMSrdMSBamkKLSBfb25fY2FyZF9jaG9zZW4odXBncmFkZTogVXBncmFkZURhdGEpICAgIyBpbnZlbnRvcnkuYWRkX3VwZ3JhZGUsIHRhZCBiZWlkeiBwYXV6aSB2YWkgcsSBZGEgbsSBa2FtbwpgYGAKI2F0c2Fpc3Rl"></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text " data-node-id="a44e8c4188df6c79" style="transform: translate(6280px, 4630px); width: 760px; height: 640px; ">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIFBhdXNlTWVudQpgQ29udHJvbCDCtyB1aS9wYXVzZV9tZW51LnRzY25gCmBwcm9jZXNzX21vZGUgPSBBTFdBWVNgCgotLS0KCioqS2FzOioqIEVzYyBpenbEk2xuZSBhciBza2HEvHVtYSBzbMSrZMWGaWVtLgoqKkvEgXDEk2M6KiogdGFpIGrEgWRhcmJvamFzIGFyxKsgdGFkLCBrYWQga29rcyBpciBhcHR1csSTdHMsIGNpdMSBZGkgcGF1emkgbmVrYWQgbmV2YXLEk3R1IGF0Y2VsdC4KCi0tLQoKYGBgZ2RzY3JpcHQKKyByZXN1bWUoKQorIHNldHRpbmdzKCkgICAgICAgICAgICAgICAgICAgICAgICAgIyBza2HEvHVtcyArIHNsxJNkemlzICJyxIFkxKt0IHLEgWTEq3TEgWp1cyIKKyBhYmFuZG9uKCkgICAgICAgICAgICAgICAgICAgICAgICAgICMgcGFtZXQgxaFvIHNwxJNsZXMgcmVpemkKKyBtYWluX21lbnUoKSAgICAgICAgICAgICAgICAgICAgICAgICMgdmlzcGlybXMgYXRjZcS8IHBhdXppCisgcXVpdCgpCi0gX3VuaGFuZGxlZF9pbnB1dChldmVudCkgICAgICAgICAgICAjIEVzYyA9PiBpZXNsxJNkeiAvIGl6c2zEk2R6IHBhdXppCi0gX29uX3ZvbHVtZV9jaGFuZ2VkKGJ1czogU3RyaW5nTmFtZSwgZGI6IGZsb2F0KSAgICMgbcWremlrYXMgLyBlZmVrdHUgYnVzCmBgYA=="></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text " data-node-id="a54513fdf5268420" style="transform: translate(7380px, 5520px); width: 780px; height: 560px; ">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIEdhbWVPdmVyU2NyZWVuCmBDb250cm9sIMK3IHVpL2dhbWVfb3Zlci50c2NuYApgcHJvY2Vzc19tb2RlID0gQUxXQVlTYAoKLS0tCgoqKkthczoqKiB1enZhcmFzIC8gemF1ZMSTanVtYSBla3LEgW5zIHNwxJNsZXMgYmVpZ8SBcy4KKipLxIFwxJNjOioqIHBhcsSBZGEgcmV6dWx0xIF0dSB1biBub3BlbG7Eq3RvIHplbHR1LCB0YWQgYWl6dmVkIGF0cGFrYcS8IHV6IGl6dsSTbG5pLgoqKlV6bWFuxKtidToqKiBhaW5hcyBtYWnFhmEsIGthbcSTciBrb2tzIGlyIGFwdHVyxJN0cy4gVmlzcGlybXMgYXRjZWwgcGF1emkuCgotLS0KCmBgYGdkc2NyaXB0Cisgb3Blbih3b246IGJvb2wsIHRpbWU6IGZsb2F0LCBnb2xkOiBpbnQpICAgIyB3b24gPSB0cnVlLCBqYSBib3NzIGlyIHV6dmFyxJN0cworIG1haW5fbWVudSgpICAgICAgICAgICAgICAgICAgICAgICAgIyBhdGNlxLwgcGF1emksIHDEgXJzbMSTZHogdXogbWFpbl9tZW51LnRzY24KKyBxdWl0KCkKYGBg"></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text " data-node-id="ff7882b139668486" style="transform: translate(5440px, 5520px); width: 840px; height: 760px; ">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIFN0YXRzU2NyZWVuCmBDb250cm9sIMK3IHVpL3N0YXRzX3NjcmVlbi50c2NuYAoKLS0tCgoqKkthczoqKiBzYXJha3N0cyBhciB2aXNpZW0gc3DEk2zEk3TEgWphIHLEgWTEq3TEgWppZW0gKE1JR0hULCBBUkVBLCBDT09MRE9XTuKApikgdW4gdG8gcGHFoXJlaXrEk2rEgW0gdsSTcnTEq2LEgW0uCioqS8SBcMSTYzoqKiBzcMSTbMSTdMSBanMgcmVkeiwga28gdmnFhmEgaXp2xJNsZXMgbWFpbmEuIFZpZW5hIGFpbmEgZGl2xIFzIHZpZXTEgXM6IExldmVsVXBNZW51IGlla8WhxIEgdW4gZWtyxIFuYSBtYWzEgSAoSFVEKSwgamEgaWVzdGF0xKtqdW1vcyB0xIEgaXIgaWVzbMSTZ3RhLgoqKlV6bWFuxKtidToqKiBuZWF0amF1bm8ga2F0csSBIGthZHLEgToga2xhdXNpZXMgU3RhdHMuY2hhbmdlZCB1biBwxIFycmFrc3RpIHRpa2FpIHRvIHZpZW51IHJpbmR1LgoKLS0tCgpgYGBnZHNjcmlwdAorIHN0YXRzOiBTdGF0cyAgICAgICAgICAgICAgICAgICAgICAgIyBzcMSTbMSTdMSBamEgU3RhdHMsIGtvIHLEgWTEq3QKLSBfcm93czogRGljdGlvbmFyeVtTdGF0LklkLCBMYWJlbF0gICMgdmllbmEgcmluZGEga2F0cmFtIHLEgWTEq3TEgWphbQpgYGAKCi0tLQoKYGBgZ2RzY3JpcHQKKyBzZXRfc3RhdHMoc3RhdHM6IFN0YXRzKSAgICAgICAgICAgICMgYWl6cGlsZGEgdmlzYXMgcmluZGFzLCBwaWVzbMSTZHphcyBzdGF0cy5jaGFuZ2VkCi0gX29uX3N0YXRzX2NoYW5nZWQoc3RhdDogU3RhdC5JZCkgICAjIGF0amF1bm8gdGlrYWkgxaFvIHJpbmR1CmBgYAojYXRrxIFydG90YS1pem1hbnRvxaFhbmEgI3ZlaWt0c3DEk2ph"></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text " data-node-id="c57b50c7318bdf7a" style="transform: translate(7120px, 4630px); width: 760px; height: 680px; ">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIERlYnVnSHVkCmBDYW52YXNMYXllciDCtyB1aS9kZWJ1Z19odWQudHNjbmAKCi0tLQoKKipLYXM6KiogZGVidWcgcGFuZWxpcyBubyBwcmV6ZW50xIFjaWphczogRlBTLCBfcHJvY2VzcyBtcywgZml6aWthcyBtcywgcHJldGluaWVrdSBza2FpdHMuCioqS8SBcMSTYzoqKiB0YXMgcsSBZGEgZ2FuIHByb2Nlc3MsIGdhbiBmaXppa2FzIGxhaWt1LCBqbyB2aXNzIHByZXRpbmlla3UgZGFyYnMgbm90aWVrIF9waHlzaWNzX3Byb2Nlc3MuIFZpZW5hIGFpbmEsIGthcyB0aWVrIGxpZXRvdGEgZGl2xIFzIHZpZXTEgXMuCgotLS0KCmBgYGdkc2NyaXB0Ci0gX2xhYmVsOiBMYWJlbApgYGAKCi0tLQoKYGBgZ2RzY3JpcHQKLSBfcHJvY2VzcyhkZWx0YSkgICAjIGxhc2EgUGVyZm9ybWFuY2UgbW9uaXRvcnVzLCDDlzEwMDAsIGxhaSBpZWfFq3R1IG1zCmBgYAojdmVpa3RzcMSTamEgI2F0a8SBcnRvdGEtaXptYW50b8WhYW5h"></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text " data-node-id="7d61a4dda7c8c862" style="transform: translate(80px, 6770px); width: 760px; height: 800px; ">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIEhlYWx0aApgTm9kZSDCtyBjb3JlL2hlYWx0aC5nZGAKCi0tLQoKKipLYXM6KiogZHrEq3bEq2JhcyBqb3NsYSwga28gdmFyIHBpZXZpZW5vdCB2aXNhbSwga2FzIHZhciBub21pcnQuCioqS8SBcMSTYzoqKiBsaWV0byBQbGF5ZXIsIGthdHJzIEVuZW15IHVuIEJvc3MuIFZpxYZpIG5laXpsZW1qLCBrYXMgbm90aWVrIG7EgXZlcyBicsSrZMSrLCDFoWlzIHRpa2FpIHBhemnFhm8gImRpZWQiIGFyIHNpZ27EgWx1LgoKLS0tCgpgYGBnZHNjcmlwdAorIG1heF9oZWFsdGg6IGZsb2F0CisgY3VycmVudDogZmxvYXQKYGBgCgotLS0KCmBgYGdkc2NyaXB0Cisgc2lnbmFsIGNoYW5nZWQoY3VycmVudDogZmxvYXQsIG1heF9oZWFsdGg6IGZsb2F0KSAgICMgSFAgam9zbGEga2xhdXPEgXMKKyBzaWduYWwgZGllZCgpICAgICAgICAgICAgICAgICAgICAgICMgxKtwYcWhbmlla3MgaXpsZW1qLCBrbyBub3rEq23EkyBuxIF2ZQorIHRha2VfZGFtYWdlKGluZm86IERhbWFnZUluZm8pICAgICAgIyBWSUVOxKpHQUlTIHZlaWRzLCBrxIEga8SBZHUgaWV2YWlub3QKKyBoZWFsKGFtb3VudDogZmxvYXQpCisgcmVzZXQobWF4X2hlYWx0aDogZmxvYXQpICAgICAgICAgICAjIHDFq2xhIHByZXRpbmlla2llbTogYXRrYWwgcGlsbmEgZHrEq3bEq2JhCmBgYAojYXRrxIFydG90YS1pem1hbnRvxaFhbmEgI2F0c2Fpc3Rl"></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text " data-node-id="8227b3e0e1f836f5" style="transform: translate(80px, 7660px); width: 760px; height: 820px; ">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIFN0YXRzCmBSZWZDb3VudGVkIMK3IGNvcmUvc3RhdHMuZ2RgCgotLS0KCioqS2FzOioqIGLEgXplcyB2xJNydMSrYmFzICsgbW9kaWZpa2F0b3J1IHNhcmFrc3RzID0gZ2FsYSBza2FpdMS8aS4KKipLxIFwxJNjOioqIGNhdXIgdG8gaWV0IFZJU0kgc3DEk2xlcyBza2FpdMS8aSAodmFyb25pcywgcGFzxKt2xIFzIHNwxJNqYXMsIHNwxJNqdSBsxKttZcWGaSwgdmVpa2FscywgYnVmZmkpLiBWaWVuYSBzaXN0xJNtYSwga2FzIGrEgWllbcSBY8SBcy4gUmV6dWx0xIF0aSB0aWVrIGtlxaFvdGksIGpvIHRvcyBsYXNhIGthdHLEgSDFocSBdmllbsSBLgoqKlV6bWFuxKtidToqKiB0byBpenZlaWRvIG5vIGphdW5hIGthdHJhaSBzcMSTbGVzIHJlaXplaS4gVG8gbmVrYWQgbmVkYWxhIHN0YXJwIHJlaXrEk20uCgotLS0KCmBgYGdkc2NyaXB0Ci0gX2Jhc2U6IERpY3Rpb25hcnlbU3RhdC5JZCwgZmxvYXRdICAjIHPEgWt1bWEgdsSTcnTEq2JhcwotIF9tb2RzOiBBcnJheVtTdGF0TW9kaWZpZXJdICAgICAgICAgIyB2aXNzLCBrYXMgdMSBcyBtYWluYQotIF9jYWNoZTogRGljdGlvbmFyeVtTdGF0LklkLCBmbG9hdF0gIyBpenLEk8S3aW7EgXRpZSByZXp1bHTEgXRpIChkaXJ0eSBmbGFnKQpgYGAKCi0tLQoKYGBgZ2RzY3JpcHQKKyBzaWduYWwgY2hhbmdlZChzdGF0OiBTdGF0LklkKSAgICAjICJNSUdIVCBtYWluxKtqxIFzIiwga2xhdXPEq3TEgWppIGF0amF1bm9qYXMKKyBnZXRfdmFsdWUoc3RhdDogU3RhdC5JZCkgZmxvYXQgICAjIGtlxaFvdHM7IGZsYXQgPT4gJSA9PiDDlworIGFkZChtOiBTdGF0TW9kaWZpZXIpICAgICAgICAgICAgICMgaXptZXQga2XFoXUgdGlrYWkgbS5zdGF0CisgcmVtb3ZlKG06IFN0YXRNb2RpZmllcikgICAgICAgICAgIyB0xIFwYXQsIHBpZW0uIGthZCBiZWlkemFzIGJ1ZmZzCmBgYAojdmVpa3RzcMSTamEgI2F0a8SBcnRvdGEtaXptYW50b8WhYW5h"></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text " data-node-id="b8982c0b5ca6440e" style="transform: translate(1760px, 7660px); width: 760px; height: 560px; ">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIFN0YXQKYFJlZkNvdW50ZWQgwrcgZW51bSBJZGAKCi0tLQoKKipLYXM6KiogdmlzdSBzcMSTbGVzIHLEgWTEq3TEgWp1IG5vc2F1a3VtdSBzYXJha3N0cy4KKipLxIFwxJNjOioqIGVudW0gSW5zcGVrdG9yxIEgcGFyxIFkxIFzIGvEgSBpemtyxKt0b8WhxIEgaXp2xJNsbmUsIHTEgXDEk2MgbmV2aWVucyBuZWphdcWhaSBuZWllcmFrc3RhICJtaWd0aCIuCgotLS0KCmBgYGdkc2NyaXB0Ck1BWF9IRUFMVEggwrcgTU9WRV9TUEVFRCDCtyBBUk1PUiDCtyBSRUdFTgpNQUdORVQgwrcgTFVDSyDCtyBHUk9XVEggwrcgR1JFRUQKTUlHSFQgwrcgQVJFQSDCtyBDT09MRE9XTiDCtyBEVVJBVElPTgpBTU9VTlQgwrcgUFJPSkVDVElMRV9TUEVFRCDCtyBQSUVSQ0UKYGBg"></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text " data-node-id="237c89b3b4247582" style="transform: translate(920px, 7660px); width: 760px; height: 620px; ">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIFN0YXRNb2RpZmllcgpgUmVzb3VyY2UgwrcgY29yZS9zdGF0X21vZGlmaWVyLmdkYAoKLS0tCgoqKkthczoqKiB2aWVuYSBtYXphIGl6bWFpxYZhIHZpZW5hbSByxIFkxKt0xIFqYW06ICIrNSIsICIrMTAgJSIgdmFpICLDlzEsNSIuCioqS8SBcMSTYzoqKiBrYXRyYSB1emxhYm9qdW1hLCBwZXJrLCBwcmlla8WhbWV0YSB1biBidWZmYSBwYW1hdGVsZW1lbnRzLiBUbyBpenZlaWRvIEluc3Bla3RvcsSBIHVuIHNhZ2xhYsSBIGvEgSBkYXR1cy4KKipVem1hbsSrYnU6KiogdGFzIGlyIGtvcMSrZ3MgdW4gdGlrYWkgbGFzxIFtcy4gTmVrYWQgbmVtYWluYW0gdMSBIHbEk3J0xKtidSBzcMSTbGVzIGxhaWvEgS4KCi0tLQoKYGBgZ2RzY3JpcHQKKyBzdGF0OiBTdGF0LklkICAgICAgICAgICAgICAgICAgICAgICMga3VyxaEgc2thaXRsaXMgKGl6dsSTbG5lKQorIG1vZGU6IE1vZGUgICAgICAgICAgICAgICAgICAgICAgICAgIyBrxIEgdG8gcGllbGlldG8KKyB2YWx1ZTogZmxvYXQgICAgICAgICAgICAgICAgICAgICAgICMgNSwgMC4xIHZhaSAxLjUKZW51bSBNb2RlOiBGTEFUIMK3IFBFUkNFTlQgwrcgTVVMVElQTFkgIyBzZWPEq2JhOiBmbGF0LCB0YWQgc3VtbcSTdGllICUsIHRhZCDDlwpgYGAKI2RhdGkgI2F0a8SBcnRvdGEtaXptYW50b8WhYW5h"></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text " data-node-id="7a8195478f1344b2" style="transform: translate(920px, 6770px); width: 760px; height: 540px; ">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIERhbWFnZUluZm8KYFJlZkNvdW50ZWRgCgotLS0KCioqS2FzOioqIHZpZW5zIHRyxIFwxKtqdW1zLCBpZXNhacWGb3RzIG1hesSBIG9iamVrdMSBLgoqKkvEgXDEk2M6KiogdmlzaSBib2rEgWp1bXUgdmVpZGkgKMWhxIF2acWGxaEsIGF1cmEsIHBpZXNrxIFyaWVucykgbm9kb2QgSGVhbHRoIHZpZW51IHVuIHRvIHBhxaF1IHBha3UuIEphIHbEk2zEgWsgcGlldmllbm8gamF1bnUgbGF1a3UgKGNyaXQsIGVsZW1lbnRzKSwgbWFpbsSBcyB2aWVuYSBrbGFzZSwgbmV2aXMga2F0cnMgdXpicnVjxJNqcy4KCi0tLQoKYGBgZ2RzY3JpcHQKKyBhbW91bnQ6IGZsb2F0ICAgICAgIyBjaWsgZGF1ZHoKKyBrbm9ja2JhY2s6IGZsb2F0ICAgIyBjaWsgc3RpcHJpIGF0Z3LFq8W+Cisgc291cmNlOiBOb2RlICAgICAgICMga3VyxaEgdG8gaXpkYXLEq2phCmBgYA=="></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text " data-node-id="272d26b0492aa544" style="transform: translate(1760px, 6770px); width: 760px; height: 740px; ">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIFBhc3NpdmVJbnN0YW5jZQpgUmVmQ291bnRlZGAKCi0tLQoKKipLYXM6KiogdGF2YXMgcGFzxKt2xIFzIHNwxJNqYXMga29waWphIMWhYWrEgSBzcMSTbGVzIHJlaXrEky4KKipLxIFwxJNjOioqIHTEgSBwYXRpIGRhdGkgLyBpbnN0YW5jZSBzYWRhbMSrxaFhbmEga8SBIHNwxJNqxIFtLiBUxIEgaXIgUmVmQ291bnRlZCwgam8gdGFpIG5hdiBkYXJiYSBrYXRyxIEga2FkcsSBLCB0aWthaSAicGlldmllbm8gbW9kaWZpa2F0b3J1cywga2FkIHBhY2XEvGFzIGzEq21lbmlzIi4KCi0tLQoKYGBgZ2RzY3JpcHQKKyBkYXRhOiBQYXNzaXZlRGF0YSAgICAgICMgcmVjZXB0ZQorIGxldmVsOiBpbnQKLSBfcGxheWVyX3N0YXRzOiBTdGF0cyAgICMga3VyIG5vbsSBayB0xIFzIG1vZGlmaWthdG9yaQpgYGAKCi0tLQoKYGBgZ2RzY3JpcHQKKyBpc19tYXhlZCgpIGJvb2wKKyBsZXZlbF91cCgpICAgICAgICAjIHBpZXZpZW5vIMWhxKsgbMSrbWXFhmEgbW9kaWZpa2F0b3J1cyBzcMSTbMSTdMSBamEgU3RhdHMKYGBgCiNhdGvEgXJ0b3RhLWl6bWFudG/FoWFuYQ=="></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="6a9e23049bef747c" style="transform: translate(4080px, 6770px); width: 760px; height: 800px; --canvas-color: #e9973f;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIFVwZ3JhZGVEYXRhICoKYGFic3RyYWN0IMK3IFJlc291cmNlYAoKLS0tCgoqKkthczoqKiBrb3DEq2fEgSBixIF6ZSB2aXNhbSwga28gdmFyIGl6dsSTbMSTdGllcyBsxKttZcWGYSBrxIFwdW3EgSAoZ2FuIGllcm/EjWllbSwgZ2FuIHBhc8SrdmFqxIFtIHNwxJNqxIFtKS4KKipLxIFwxJNjOioqIHTEgSBrxIEgYWJpZW0gaXIgxaFpcyB2ZWPEgWtzLCB2YWphZyB0aWthaSBWSUVOVSBpbnZlbnTEgXJ1IHVuIFZJRU5VIGzEq21lxYZhIGvEgXB1bWEgZWtyxIFudS4KCi0tLQoKYGBgZ2RzY3JpcHQKKyBpZDogU3RyaW5nTmFtZSAgICAgICAgICAgICAgICAjIHVuaWvEgWxhIGF0c2zEk2dhLCBsaWV0byBhcsSrIHNhZ2xhYsSBxaFhbsSBCisgZGlzcGxheV9uYW1lOiBTdHJpbmcgICAgICAgICAgIyByxIFkYSB1eiBrYXJ0xKt0ZXMKKyBpY29uOiBUZXh0dXJlMkQKKyByYXJpdHk6IGZsb2F0ICAgICAgICAgICAgICAgICAjIGNpayBiaWXFvmkgdG8gcGllZMSBdsSBCisgbGV2ZWxzOiBBcnJheVtVcGdyYWRlTGV2ZWxdICAgIyBsZXZlbHNbMF0gPSBrbyBzYcWGZW0gMi4gbMSrbWVuxKsKYGBgCgotLS0KCmBgYGdkc2NyaXB0CisgbWF4X2xldmVsKCkgaW50ICAgIyBsZXZlbHMuc2l6ZSgpICsgMQpgYGAKI2F0a8SBcnRvdGEtaXptYW50b8WhYW5hICNkYXRp"></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="796e5600288f24db" style="transform: translate(3240px, 6770px); width: 760px; height: 520px; --canvas-color: #e9973f;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIFVwZ3JhZGVMZXZlbApgUmVzb3VyY2VgCgotLS0KCioqS2FzOioqIGtvIHNhxYZlbSwgc2FzbmllZHpvdCB2aWVudSBsxKttZW5pOiBrYXJ0xKt0ZXMgdGVrc3RzICsgbW9kaWZpa2F0b3J1IHNhcmFrc3RzLgoqKkvEgXDEk2M6KiogbMSrbWXFhmkgaXIgREFUSS4gSWVyb8SNYSBiYWxhbnPEk8WhYW5hID0gxaFvIHbEk3J0xKtidSBsYWJvxaFhbmEgSW5zcGVrdG9yxIEuCgotLS0KCmBgYGdkc2NyaXB0CisgZGVzY3JpcHRpb246IFN0cmluZyAgICAgICAgICAgICAgIyAiKzEgxaHEgXZpxYbFoSIgPT4ga2FydMSrdGVzIHRla3N0cworIG1vZGlmaWVyczogQXJyYXlbU3RhdE1vZGlmaWVyXSAgICMgcGllbGlldG8sIHNhc25pZWR6b3QgxaFvIGzEq21lbmkKYGBgCiNkYXRpICNhdGvEgXJ0b3RhLWl6bWFudG/FoWFuYQ=="></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="03b390a9eb9da0bd" style="transform: translate(4920px, 6770px); width: 780px; height: 880px; --canvas-color: #e9973f;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIEFiaWxpdHlEYXRhCmBSZXNvdXJjZSDCtyBkYXRhL2FiaWxpdGllcy8qLnRyZXNgCgotLS0KCioqS2FzOioqIGllcm/EjWEgUkVDRVBURTogMS4gbMSrbWXFhmEgc2thaXTEvGkgdW4gdXp2ZWTEq2JhcyBhaW5hLCBrbyB0YXMgbGlldG8uCioqS8SBcMSTYzoqKiBqYXVucyBlc2/FoWEgdmVpZGEgaWVyb2NpcyA9IGphdW5zIGZhaWxzLiBTcMSTbGVzIGxhaWvEgSB0YXMgbmVrYWQgbmVtYWluxIFzLCB0xIFwxJNjIHRvIHZhciBkcm/FoWkgZGFsxKt0LgoqKlV6bWFuxKtidToqKiBuZWthZCBuZWdsYWLEgSBgbGV2ZWxgIMWhZWl0ISBgbG9hZCgpYCBhdGdyaWXFviBWSUVOVSBrb3DEq2d1IG9iamVrdHUuCgotLS0KCmBgYGdkc2NyaXB0CisgYmVoYXZpb3I6IFBhY2tlZFNjZW5lICAgICAjIGFpbmEsIGthcyBkYXJhIGRhcmJ1IChwcm9qZWN0aWxlIC8gb3JiaXQgLyBhdXJhKQorIGRhbWFnZTogZmxvYXQgICAgICAgICAgICAgIyAxLiBsxKttZcWGYSBza2FpdMS8aSDihpMKKyBjb29sZG93bjogZmxvYXQKKyBhbW91bnQ6IGludAorIGFyZWE6IGZsb2F0CisgcHJvamVjdGlsZV9zcGVlZDogZmxvYXQKKyBkdXJhdGlvbjogZmxvYXQKKyBwaWVyY2U6IGludApgYGAKCi0tLQoKYGBgZ2RzY3JpcHQKKyBiYXNlX3N0YXRzKCkgRGljdGlvbmFyeSAgICMgcMSBcnbEk3LFoSBsYXVrdXMgcGFyIFN0YXQuSWQKYGBgCiNkYXRp"></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="e73aa0777bf955e3" style="transform: translate(5780px, 6770px); width: 760px; height: 540px; --canvas-color: #e9973f;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIFBhc3NpdmVEYXRhCmBSZXNvdXJjZSDCtyBkYXRhL3Bhc3NpdmVzLyoudHJlc2AKCi0tLQoKKipLYXM6KiogcGFzxKt2cyBwcmlla8WhbWV0cyAoc3BpbsSBdGksIGJydcWGYXMsIHNwxIFybmnigKYpLgoqKkvEgXDEk2M6KiogdGFtIGlyIHRhcyBwYXRzIHZlY8SBa3Mga8SBIHNwxJNqxIFtLCB0xIFwxJNjIHRhcyBwYXLEgWTEgXMgdGFqxIEgcGHFocSBIGzEq21lxYZhIGvEgXB1bWEgaXp2xJNsbsSTLiBUxIEgbMSrbWXFhnUgc2/EvGkgbWFpbmEgU1DEkkzEklTEgEpBIHLEgWTEq3TEgWp1cywgbmV2aXMgaWVyb8SNYS4KKipVem1hbsSrYnU6KiogbGV2ZWxzWzBdIGlyIDIuIGzEq21lbmlzLCB0xIFwxJNjIGl6bGVtLCBrbyBkb2QgMS4gbMSrbWVuaXMuCgotLS0KCmBgYGdkc2NyaXB0CihuZWvEgSBqYXVuYTogdmlzcyBuxIFrIG5vIFVwZ3JhZGVEYXRhKQpgYGAKI2RhdGkgI2F0a8SBcnRvdGEtaXptYW50b8WhYW5h"></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="1f383c3c88354c2b" style="transform: translate(3240px, 7740px); width: 760px; height: 800px; --canvas-color: #e9973f;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIENoYXJhY3RlckRhdGEKYFJlc291cmNlIMK3IGRhdGEvY2hhcmFjdGVycy8qLnRyZXNgCgotLS0KCioqS2FzOioqIHZpZW5zIHNwxJNsxJNqYW1zIHZhcm9uaXM6IGLEgXplcyByxIFkxKt0xIFqaSwgc8SBa3VtYSBpZXJvY2lzIHVuIHBlcmtzLgoqKkvEgXDEk2M6KiogamF1bnMgdmFyb25pcyA9IGphdW5zIGZhaWxzLCBiZXoga29kYS4gS2F0cnMgc2tvbMSTbnMgcGlldmllbm8gdmllbnUuIEthdHJzIHZhcm9uaXMgaXIgc2F2cyBmYWlscywgdMSBcMSTYyBuZXZpZW5zIG5lbGFibyBrb3DEq2d1IHNhcmFrc3R1LCB1biBuYXYgbWVyZ2Uga29uZmxpa3R1LgoKLS0tCgpgYGBnZHNjcmlwdAorIGlkOiBTdHJpbmdOYW1lCisgZGlzcGxheV9uYW1lOiBTdHJpbmcKKyBwb3J0cmFpdDogVGV4dHVyZTJEICAgICAgICAgICAgICAgICMgcsSBZGEgaXp2xJNsZXMgZWtyxIFuxIEKKyBtYXhfaGVhbHRoIMK3IG1vdmVfc3BlZWQgwrcgYXJtb3IgwrcgcmVnZW4gwrcgbWFnbmV0OiBmbG9hdCAgICMgYsSBemVzIHLEgWTEq3TEgWppCisgc3RhcnRpbmdfYWJpbGl0eTogQWJpbGl0eURhdGEgICAgICAjIGllcm9jaXMsIGFyIGtvIHPEgWMKKyBwZXJrczogQXJyYXlbU3RhdE1vZGlmaWVyXSAgICAgICAgICMgcGFzdMSBdsSrZ2kgYm9udXNpLCBwaWVtLiArMTAgJSBncmVlZApgYGAKCi0tLQoKYGBgZ2RzY3JpcHQKKyBiYXNlX3N0YXRzKCkgRGljdGlvbmFyeSAgICMgPT4gU3RhdHMubmV3KC4uLikKYGBgCiNkYXRpICNhdGvEgXJ0b3RhLWl6bWFudG/FoWFuYQ=="></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="9bb1356602a08657" style="transform: translate(4920px, 7740px); width: 760px; height: 660px; --canvas-color: #e9973f;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIEVuZW15RGF0YQpgUmVzb3VyY2UgwrcgZGF0YS9lbmVtaWVzLyoudHJlc2AKCi0tLQoKKipLYXM6KiogdmllbmEgcHJldGluaWVrdSBUSVBBIGFwcmFrc3RzIChzaWtzcMSBcm5pcywgem9tYmlqcywgc3Bva3PigKYpLgoqKkvEgXDEk2M6KiogamF1bnMgcHJldGluaWVrYSB0aXBzID0gamF1bnMgZmFpbHMsIGJleiBrb2RhLiBQcmV0aW5pZWtpIGxhc2Egc2thaXTEvHVzIG5vIMWhZWppZW5lcywgbmV2aXMga2F0cmFtIGlyIHNhdnMgU3RhdHMgb2JqZWt0cyAoc2ltdGllbSBwcmV0aW5pZWt1IHRhcyBixat0dSBwYXIgZMSBcmd1KS4KCi0tLQoKYGBgZ2RzY3JpcHQKKyBtYXhfaGVhbHRoOiBmbG9hdAorIHNwZWVkOiBmbG9hdAorIGNvbnRhY3RfZGFtYWdlOiBmbG9hdCAgICMgYm9qxIFqdW1pLCBwaWVza2Fyb3RpZXMgc3DEk2zEk3TEgWphbQorIHhwOiBpbnQgICAgICAgICAgICAgICAgICMgY2lrIFhQIG5vbWV0CisgcmFkaXVzOiBmbG9hdCAgICAgICAgICAgIyBzYWR1cnNtZXMgaXptxJNycworIHRleHR1cmU6IFRleHR1cmUyRAorIGNoYXNlX3NwcmVhZDogZmxvYXQgICAgICMgY2lrIHBsYXRzIGlyIG5vYsSrZGVzIGdyZWR6ZW5zCmBgYAojZGF0aQ=="></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="0acc02bdb04da6e6" style="transform: translate(4080px, 7740px); width: 760px; height: 620px; --canvas-color: #e9973f;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIFNwYXduUnVsZQpgUmVzb3VyY2UgwrcgZGF0YS93YXZlcy8qLnRyZXNgCgotLS0KCioqS2FzOioqIHZpZW5hIHZpxLzFhnUgcGzEgW5hIHJpbmRhOiAicmFkaSDFoE8gcHJldGluaWVrdSBubyBYIGzEq2R6IFkgc2VrdW5kZWksIE4gcmVpemVzIHNla3VuZMSTIi4KKipLxIFwxJNjOioqIHZpc2EgZ3LFq3TEq2JhcyBsxKtrbmUgaXIgxaHEgWR1IGZhaWx1IHNhcmFrc3RzLiBCYWxhbnPEk8WhYW5hID0gc2thaXTEvHUgbGFib8WhYW5hLCBuZXZpcyBrb2RzLgoKLS0tCgpgYGBnZHNjcmlwdAorIGVuZW15OiBFbmVteURhdGEKKyBmcm9tX3NlY29uZHM6IGZsb2F0CisgdG9fc2Vjb25kczogZmxvYXQKKyBwZXJfc2Vjb25kOiBmbG9hdCAgICAgIyB2YXIgYsWrdCAwLjU6IFNwYXduRGlyZWN0b3IgdXprcsSBagpgYGAKI2RhdGk="></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text " data-node-id="8b1b3f9a7bdbb9c6" style="transform: translate(80px, 1100px); width: 2600px; height: 320px; ">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="Ci0gR29kb3QgYWx3YXlzIGhhcyBhIGAvcm9vdGAuIFVuZGVyIGl0IGFyZSB0aGUgKiphdXRvbG9hZHMqKiwgd2hpY2ggYXJlIGFsaXZlIHRoZSB3aG9sZSB0aW1lLCBhbmQgKipvbmUgY3VycmVudCBzY2VuZSoqLCB3aGljaCBnZXRzIHN3YXBwZWQgKG1lbnUgPT4gY2hhcmFjdGVyIHNlbGVjdCA9PiBydW4gPT4gZ2FtZSBvdmVyID0+IG1lbnUpLgotICoqV2UgaGF2ZSBvbmx5IHRocmVlIGF1dG9sb2Fkcywgb24gcHVycG9zZS4qKiBHbG9iYWxzIGFyZSBlYXN5IHRvIHJlYWNoIGFuZCBoYXJkIHRvIHJlYXNvbiBhYm91dCwgYmVjYXVzZSBhbnl0aGluZyBjYW4gY2hhbmdlIHRoZW0gZnJvbSBhbnl3aGVyZS4gRWFjaCBhdXRvbG9hZCBoYXMgdG8gZWFybiBpdHMgcGxhY2U6CiAgICAtIGBHYW1lYCBob2xkcyBkYXRhIHRoYXQgaGFzIHRvIHN1cnZpdmUgYSBzY2VuZSBjaGFuZ2UuCiAgICAtIGBQb29sc2AgaXMgdGhlIG9uZSBkb29yIGZvciBzcGF3bmluZy4KICAgIC0gYEV2ZW50c2AgY2FycmllcyBhIGZldyBzaWduYWxzIGJldHdlZW4gc3lzdGVtcyB0aGF0IGRvbid0IGtub3cgZWFjaCBvdGhlci4KLSAqKlRoZSBmaXJzdCBvcHRpbWl6YXRpb24gZnJvbSB0aGUgcHJlc2VudGF0aW9uIGlzIGFscmVhZHkgaGVyZS4qKiBgR2FtZS5wbGF5ZXJfcG9zaXRpb25gIGlzIHRoZSBzbGlkZSAiU3DEk2zEk3TEgWpzIHRvIHJha3N0YSwgdmlzaSBwcmV0aW5pZWtpIHRvIGxhc2EiOiBvbmUgd3JpdGUgcGVyIGZyYW1lIGluc3RlYWQgb2YgMTAwMCBncm91cCBsb29rdXBzLiBJdCdzIGEgKipjYWNoZSoqLCBzbyBhc2sgIndoZW4gZG9lcyBpdCBnbyBzdGFsZT8iIFRoZSBhbnN3ZXIgaXMgbmV2ZXIgd2l0aGluIGEgZnJhbWUsIGJlY2F1c2UgdGhlIHBsYXllciB3cml0ZXMgaXQgb25jZSBhdCB0aGUgc3RhcnQgb2YgdGhlIGZyYW1lLg=="></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text " data-node-id="effbae21f3e79485" style="transform: translate(2280px, 2050px); width: 600px; height: 380px; ">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="LSBUaGUgY29udGFpbmVycyBhcmUgcGxhaW4gYE5vZGUyRGAgImZvbGRlcnMiLiBUaGV5IGhhdmUgbm8gc2NyaXB0LiBXaHkgaGF2ZSB0aGVtPwogICAgLSBgUG9vbHMudGFrZShzY2VuZSwgcGFyZW50KWAgbmVlZHMgdG8ga25vdyAqKndoZXJlKiogdG8gcHV0IGEgbm9kZS4KICAgIC0gKipEcmF3IG9yZGVyKio6IHBpY2t1cHMgdW5kZXIgZW5lbWllcywgZWZmZWN0cyBvbiB0b3AuCiAgICAtICoqRGVidWdnaW5nKio6IGluIHRoZSBSZW1vdGUgdHJlZSB5b3UgY2FuIG9wZW4gYEVuZW1pZXNgIGFuZCBjb3VudCB0aGVtLgogICAgLSAqKkNsZWFudXAqKjogd2hlbiBgTWFpbmAgaXMgZnJlZWQgYXQgdGhlIGVuZCBvZiBhIHJ1biwgYWxsIG9mIGl0IGdvZXMgd2l0aCBpdC4KLSBgVUlgIGlzIGEgYENhbnZhc0xheWVyYCBzbyB0aGUgSFVEIHN0YXlzIHN0aWxsIHdoaWxlIHRoZSBjYW1lcmEgbW92ZXMu"></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="d61cdb5488dc7ac0" style="transform: translate(0px, -820px); width: 1280px; height: 480px; --canvas-color: #fb464c;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIEFwesSrbcSTanVtaQpgK2AgcHVibGlza3MgwrcgYC1gIHByaXbEgXRzIChgX25hbWVgKSDCtyBgJGAga29uc3RhbnRlIMK3IGAqYCBhYnN0cmFrdHMKYDw8VGlwcyDCtyBmYWlscz4+YCA9IEdvZG90IG1lemdsYSB0aXBzIHVuIGZhaWxzLCBrdXLEgSB0YXMgYXRyb2RhcwpWaXNpIFJlc291cmNlIGxhdWtpIGlyIGBAZXhwb3J0YCAodG9zIHJlZGnEo8STIEluc3Bla3RvcsSBKQoKKipCdWx0YXMqKgotIG5lcMSBcnRyYXVrdGEgbMSrbmlqYSwgcm9tYnMgcGllIHZlY8SBa2EgPSBixJNybmEgbWV6Z2xzIChwaWVkZXIgdmVjxIFrYW0pCi0gbmVwxIFydHJhdWt0YSBsxKtuaWphLCBidWx0YSA9IG1haW7Eq2dhaXMgbm9yxIFkYSB1eiAoZXRpxLdldGUgPSBtYWluxKtnxIEgbm9zYXVrdW1zKQotIHB1bmt0xJN0YSBsxKtuaWphLCBidWx0YSA9IGl6c2F1a3VtcyB2YWkgc2lnbsSBbHMgc3DEk2xlcyBsYWlrxIEKLSBuZXDEgXJ0cmF1a3RhIGzEq25pamEsIHR1a8WhcyB0csSrc3N0xatyaXMgPSBgZXh0ZW5kc2AgKG1hbnRvKQotIHJhdXN0xKt0YSBsxKtuaWphLCB0dWvFoXMgdHLEq3NzdMWrcmlzID0gaWV2xJNybyBsxKtndW11IChgUG9vbGFibGVgKQ=="></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="d53334faa41a8362" style="transform: translate(1400px, -820px); width: 1040px; height: 280px; --canvas-color: #fb464c;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIFBhbWF0cHJpbmNpcGkKI3ZlaWt0c3DEk2phOiBpenbEk2xlLCBrbyBwYW1hdG8gbcSTcsSranVtcwojYXRrxIFydG90YS1pem1hbnRvxaFhbmE6IHZpZW5hIGxpZXRhLCBrbyBsaWV0byBkYXVkesSBcyB2aWV0xIFzCiNkYXRpOiBzYXR1cnMgZHrEq3ZvIGAudHJlc2AgZmFpbG9zLCBuZXZpcyBrb2TEgQojYXRzYWlzdGU6IHNpc3TEk21hcyBzYXppbsSBcyBhciBzaWduxIFsaWVtLCBuZXZpcyB6aW5vdCB2aWVuYSBwYXIgb3RydQojbMSrZ3Vtczoga29wxKtnYXMgbWV0b2RlcyBrb3DEq2dhcyB2ZWPEgWtrbGFzZXMgdmlldMSB"></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="9b9f9d624f0c9177" style="transform: translate(2560px, -820px); width: 2040px; height: 280px; --canvas-color: #fb464c;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="fCBNZWFuaW5nICAgICAgICAgICAgICAgICAgICAgICAgICAgfCBNZXJtYWlkICAgICAgICAgfCBQYXRoIHN0eWxlIHwgQXJyb3cgZW5kICAgICAgICAgICAgICAgICAgICB8IENvbG9yICB8IExhYmVsICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfAp8LS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS18LS0tLS0tLS0tLS0tLS0tLS18LS0tLS0tLS0tLS0tfC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS18CnwgQiBpcyBhIGNoaWxkIG5vZGUgb2YgQSAoQSBvd25zIEIpIHwgQSAqLS0gQiAgICAgICAgIHwgc29saWQgICAgICB8IGZpbGxlZCBkaWFtb25kIGF0IEEgICAgICAgICAgfCBub25lICAgfCB0aGUgdmFyaWFibGUgbmFtZSwgaWYgdGhlcmUgaXMgb25lIHwKfCBBIGhhcyBhIHZhcmlhYmxlIHBvaW50aW5nIGF0IEIgICAgfCBBIC0tPiBCICAgICAgICAgfCBzb2xpZCAgICAgIHwgbm9ybWFsIGFycm93IGF0IEIgICAgICAgICAgICB8IHllbGxvdyB8IHRoZSB2YXJpYWJsZSBuYW1lICAgICAgICAgICAgICAgICAgfAp8IHJ1bnRpbWUgY2FsbCBvciBzaWduYWwgICAgICAgICAgICB8IEEgLi4+IEIgICAgICAgICB8IGRvdHRlZCAgICAgfCBub3JtYWwgYXJyb3cgYXQgQiAgICAgICAgICAgIHwgb3JhbmdlIHwgd2hhdCBpcyBjYWxsZWQgLyBlbWl0dGVkICAgICAgICAgICB8CnwgQiBleHRlbmRzIEEgICAgICAgICAgICAgICAgICAgICAgIHwgQSA8XHwtLSBCICAgICAgIHwgc29saWQgICAgICB8IHRyaWFuZ2xlIG91dGxpbmUgYXQgQSAgICAgICAgfCBwdXJwbGUgfCBleHRlbmRzICAgICAgICAgICAgICAgICAgICAgICAgICAgIHwKfCBCIGZvbGxvd3MgdGhlIHBvb2wgY29udHJhY3QgICAgICAgfCBCIC4uXHw+IFBvb2xhYmxlIHwgZGFzaGVkICAgICB8IHRyaWFuZ2xlIG91dGxpbmUgYXQgUG9vbGFibGUgfCBncmVlbiAgfCBsxKtndW1zICAgICAgICAgICAgICAgICAgICAgICAgICAgICB8Cg=="></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="4347e7779648ce23" style="transform: translate(7120px, 3120px); width: 1000px; height: 580px; --canvas-color: #fb464c;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="fCBEZWNpc2lvbiBvbiB0aGUgY2FudmFzICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB8IE1lYXN1cmVtZW50IGZyb20gdGhlIHByZXNlbnRhdGlvbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB8CnwgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0gfCAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0gfAp8IGBFbmVteWAgaXMgYW4gKipBcmVhMkQqKiwgbW92ZWQgd2l0aCBgcG9zaXRpb24gKz1gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHwgYENoYXJhY3RlckJvZHkyRGAgKyBgbW92ZV9hbmRfc2xpZGUoKWAgPSAqKjEzLjYgbXMqKiBmb3IgMTAwMC4gYEFyZWEyRGAgPSAqKjMuNSBtcyoqLiAgICAgICAgICAgIHwKfCBgX29mZnNldGA6IGVhY2ggZW5lbXkgY2hhc2VzIGl0cyBvd24gcG9pbnQgYXJvdW5kIHRoZSBwbGF5ZXIgICAgICAgICAgICAgICAgICAgICB8IDUwMDAgZW5lbWllcyBvbiBvbmUgcG9pbnQgPSAqKjEwNCBtcyoqLiBXaXRoIGFuIG9mZnNldCA9ICoqNi45IG1zKiouIEFuZCB0aGUgc3dhcm0gbG9va3MgYmV0dGVyLiB8CnwgTGF5ZXIgMiwgKiptYXNrIG5vbmUqKjogZW5lbWllcyBkb24ndCBsb29rIGF0IGVhY2ggb3RoZXIgICAgICAgICAgICAgICAgICAgICAgICAgfCBCeSBkZWZhdWx0IGV2ZXJ5dGhpbmcgaXMgb24gbGF5ZXIgMSBhbmQgc2VlcyBsYXllciAxLCBzbyBlbmVtaWVzIGNvbGxpZGUgd2l0aCBlYWNoIG90aGVyLiAgICAgICAgfAp8ICoqTm8gYFN0YXRzYCBwZXIgZW5lbXkuKiogTnVtYmVycyBjb21lIGZyb20gYEVuZW15RGF0YWAgw5cgYGRpZmZpY3VsdHkoKWAgICAgICAgICB8IEEgYFN0YXRzYCBvYmplY3QgZm9yIGVhY2ggb2YgaHVuZHJlZHMgb2YgZW5lbWllcyBjb3N0cyBhIGxvdCBhbmQgZ2l2ZXMgbm90aGluZy4gICAgICAgICAgICAgICAgICB8CnwgYE1BWF9FTkVNSUVTYCBoYXJkIGNhcCAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfCBTZXRzIGEgY2VpbGluZyBvbiB0aGUgZnJhbWUgYnVkZ2V0ICgxNi42IG1zKS4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfAp8IGBfcmVjeWNsZV9mYXJfZW5lbWllcygpYDogbW92ZSBhIGxhZ2dpbmcgZW5lbXkgdG8gdGhlIHJpbmcgaW5zdGVhZCBvZiBmcmVlaW5nIGl0IHwgTm8gYHF1ZXVlX2ZyZWUoKWAgKyBgaW5zdGFudGlhdGUoKWAgc3Bpa2UuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHwKfCBgR2FtZS5lbmVteV9jb3VudGAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB8IE9uZSBjb3VudGVyIGluc3RlYWQgb2YgY291bnRpbmcgbm9kZXMgZXZlcnkgZnJhbWUuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB8"></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="5d694d95c4a8eaf5" style="transform: translate(4720px, -820px); width: 960px; height: 560px; --canvas-color: #fb464c;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIE5hbWUKYEdvZG90IHR5cGUgwrcgZmlsZWAKCi0tLQoKKipLYXM6KioKKipLxIFwxJNjOioqCgotLS0KCmBgYGdkc2NyaXB0CisgcHVibGljX2ZpZWxkOiBUeXBlICAgICAgICAjIMSrc2EgcGllesSrbWUKLSBfcHJpdmF0ZV9maWVsZDogVHlwZSAgICAgICMgxKtzYSBwaWV6xKttZQpgYGAKCi0tLQoKYGBgZ2RzY3JpcHQKKyBtZXRob2QoKSBSZXR1cm5UeXBlICAgICAgICMgxKtzYSBwaWV6xKttZQpgYGAKI3ZlaWt0c3DEk2phICNhdGvEgXJ0b3RhLWl6bWFudG/FoWFuYQ=="></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="3f164c2466407cbb" style="transform: translate(3880px, 580px); width: 1000px; height: 300px; --canvas-color: #a882ff;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIFNpZ27EgWxpIHV6IGF1Z8WhdSwgaXpzYXVrdW1pIHV6IGxlanUKKipLYXM6Kiogbm90ZWlrdW1zLCBrxIEgbcWrc3UgbWV6Z2xpIHNhemluxIFzLgoqKkvEgXDEk2M6KiogbWV6Z2x1LCBrYXMgdGlrYWkgKnBhemnFhm8qLCB2YXIgaXptYW50b3QgamVia3VyLiBNZXpnbGFtLCBrYXMgKml6c2F1YyosIGrEgXppbmEsIGthIGFkcmVzxIF0cyBla3Npc3TEky4KLSBWZWPEgWtpIGl6c2F1YyBzYXZ1IGLEk3JudSBtZXRvZGVzLgotIELEk3JuaSByYWlkYSBzaWduxIFsdXMgdW4gbmV6aW5hLCBrYXMga2xhdXPEgXMuCi0gYEV2ZW50c2AgaXIgdGlrYWkgc2lzdMSTbcSBbSwgc3RhcnAga3VyxIFtIG5hdiBrb3DEq2dhIHZlY8SBa2Eu"></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="1ffdadb427f1152c" style="transform: translate(0px, 8920px); width: 1600px; height: 140px; --canvas-color: #fb464c;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMgS2F0cmEga2FzdGUgxaFlaXQgZWtzaXN0xJMgdmFpIG51IHTEgXDEk2MsIGthIHRvIHByYXPEq2phIG3Ek3LEq2p1bXMsIHZhaSB0xIFwxJNjLCBrYSB0xIEgxLxhdWogcGlldmllbm90IHNhdHVydSwgbmVhaXp0aWVrb3Qga29kdS4="></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="6ca75e8ad6b69842" style="transform: translate(1720px, 8920px); width: 2000px; height: 800px; --canvas-color: #fb464c;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIGAjdmVpa3RzcMSTamFgOiB3aGVyZSB0aGUgb3B0aW1pemF0aW9uIGxpdmVzCgp8V2hlcmUgb24gdGhlIGNhbnZhc3xXaGF0IHdlIGRvfEV2aWRlbmNlIGZyb20gdGhlIHByZXNlbnRhdGlvbnwKfC0tLXwtLS18LS0tfAp8YEVuZW15YHxgQXJlYTJEYCArIGBwb3NpdGlvbiArPWAgaW5zdGVhZCBvZiBgQ2hhcmFjdGVyQm9keTJEYHwxMy42IG1zID0+IDMuNSBtcyBmb3IgMTAwMHwKfGBFbmVteS5fb2Zmc2V0YHxlYWNoIGVuZW15IGNoYXNlcyBpdHMgb3duIHBvaW50fDEwNCBtcyA9PiA2LjkgbXMgZm9yIDUwMDB8CnxDb2xsaXNpb24gbGF5ZXJzIG9uIGV2ZXJ5IGNhcmR8ZW5lbWllcyBkb24ndCBtYXNrIGVhY2ggb3RoZXI7IGdlbXMgbWFzayBvbmx5IHRoZSBwbGF5ZXJ8ZGVmYXVsdCAiZXZlcnl0aGluZyBzZWVzIGV2ZXJ5dGhpbmciIGlzIHdhc3RlZCB3b3JrfAp8YEdhbWUucGxheWVyX3Bvc2l0aW9uYHxvbmUgc2hhcmVkIGNhY2hlZCB2YWx1ZXwxMDAwIGxvb2t1cHMgPT4gMSB3cml0ZXwKfGBQcm9qZWN0aWxlQmVoYXZpb3IuX3RhcmdldGB8Y2FjaGUgdGhlIGFuc3dlciwgcmVzY2FuIGV2ZXJ5IH4wLjI1IHMgYXQgcmFuZG9tfDguOCBtcyA9PiAwLjYgbXMgKDE1w5cpfAp8YFN0YXRzLl9jYWNoZWB8ZGlydHkgZmxhZywgZHJvcHBlZCBwZXIgc3RhdHxgZ2V0X3ZhbHVlKClgIHJ1bnMgb24gZXZlcnkgc2hvdCBhbmQgaGl0fAp8QmVoYXZpb3JzIGZpcmUgd2l0aCBhIHNuYXBzaG90fHByb2plY3RpbGVzIG5ldmVyIHF1ZXJ5IGBTdGF0c2AgcGVyIGZyYW1lfHNhbWUgaWRlYTogZG9uJ3QgcmVwZWF0IHdvcmt8CnxgUG9vbHNgICsgYWxsIGdyZWVuIGNhcmRzfHBvb2wgd2hhdCBjaHVybnMsIHByZXdhcm18c3Bpa2VzIOKIkjM5ICUgKGxpZ2h0KSAvIOKIkjU3ICUgKGhlYXZ5KTsgaWRsZSA1MDAwID0gMC4wMTIgbXN8CnxgU3Bhd25EaXJlY3RvcmB8YE1BWF9FTkVNSUVTYCwgcmVjeWNsZSBmYXIgZW5lbWllcywgbm8gYFN0YXRzYCBwZXIgZW5lbXl8a2VlcHMgdGhlIGZyYW1lIGluc2lkZSAxNi42IG1zfAp8YEdlbVNwYXduZXJgfGBNQVhfR0VNU2AgKyBtZXJnZXxmZXdlciBvYmplY3RzIGJlYXRzIGNoZWFwZXIgb2JqZWN0c3wKfGBGeFNwYXduZXJgfHBlci1mcmFtZSBudW1iZXIgY2FwLCB2b2ljZSBsaW1pdHxzcGlrZXMgY29tZSBmcm9tIGJ1cnN0c3wKfE9yYml0IC8gQXVyYXxwZXItZW5lbXkgaGl0IGNvb2xkb3duLCBzdGFnZ2VyZWQgdGlja3N8YGdldF9vdmVybGFwcGluZ19hcmVhcygpYCBhbGxvY2F0ZXMgZXZlcnkgY2FsbHwKfGBTd2FybVRlc3RgICsgYERlYnVnSHVkYHx0aGUgcmVncmVzc2lvbiB0ZXN0fCJtZWFzdXJlIGJlZm9yZSBhbmQgYWZ0ZXIsIHdpdGggdGhlIHNhbWUgdGVzdCJ8"></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="bec36edf140fd9ba" style="transform: translate(3840px, 8920px); width: 1300px; height: 540px; --canvas-color: #fb464c;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIGAjYXRrxIFydG90YS1pem1hbnRvxaFhbmFgOiB3aGVyZSB3ZSByZXVzZQoKfFJldXNlZCB0aGluZ3xVc2VkIGJ5fAp8LS0tfC0tLXwKfGBTdGF0c2AgKyBgU3RhdE1vZGlmaWVyYHxwbGF5ZXIsIGV2ZXJ5IGFiaWxpdHkgaW5zdGFuY2UsIHBhc3NpdmVzLCBjaGFyYWN0ZXIgcGVya3MsIG1ldGEgc2hvcCwgdGVtcG9yYXJ5IGJ1ZmZzfAp8YEhlYWx0aGB8UGxheWVyLCBFbmVteSwgQm9zc3wKfGBVcGdyYWRlRGF0YWB8YWJpbGl0aWVzIGFuZCBwYXNzaXZlcywgc28gb25lIGludmVudG9yeSBhbmQgb25lIGxldmVsLXVwIHNjcmVlbnwKfGBQb29scy50YWtlKClgfGV2ZXJ5IGNodXJuaW5nIHNjZW5lOiBvbmUgZG9vciwgb25lIG9uL29mZiBzd2l0Y2h8CnxgLnRyZXNgIGRhdGEgZmlsZXN8ZW5lbWllcywgd2F2ZXMsIGFiaWxpdGllcywgcGFzc2l2ZXMsIGNoYXJhY3RlcnM6IG5ldyBjb250ZW50IHdpdGhvdXQgY29kZXwKfGBFdmVudHNgfGV2ZXJ5IG5ldyBzeXN0ZW0gcGx1Z3MgaW4gd2l0aG91dCBjaGFuZ2luZyB0aGUgb2xkIG9uZXN8CnxgRGVidWdIdWRgfHRoZSBydW4gYW5kIHRoZSBzd2FybSB0ZXN0fA=="></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text has-color" data-node-id="967a85002717f689" style="transform: translate(5260px, 8920px); width: 2000px; height: 460px; --canvas-color: #fb464c;">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="IyMjIFdoZXJlIHdlIGRlbGliZXJhdGVseSBkbyBOT1QgcmV1c2UsIGFuZCB3aHkKCnxQbGFjZXxXaGF0IHdlIGRvIGluc3RlYWR8V2h5fAp8LS0tfC0tLXwtLS18CnxQb29sZWQgc2NlbmVzfGEgKipjb250cmFjdCoqIChsxKtndW1zKSAoYGZpbmlzaGVkYCAvIGBsYXVuY2hgIC8gYHJlc2V0YCksIG5vdCBhIGBQb29sYWJsZWAgcGFyZW50IGNsYXNzfEdEU2NyaXB0IGV4dGVuZHMgb25lIGNsYXNzOyB0aGV5IG5lZWQgZGlmZmVyZW50IGVuZ2luZSB0eXBlcyAoYEFyZWEyRGAsIGBHUFVQYXJ0aWNsZXMyRGAsIGBBdWRpb1N0cmVhbVBsYXllcjJEYCwgYE5vZGUyRGApfAp8RW5lbWllc3wqKm5vIGBTdGF0c2Agb2JqZWN0KiogZWFjaDsgYEVuZW15RGF0YWAgw5cgb25lIGRpZmZpY3VsdHkgbnVtYmVyfGh1bmRyZWRzIG9mIGBTdGF0c2Agb2JqZWN0cyBjb3N0IGEgbG90IGFuZCBhZGQgbm90aGluZ3wKfEJvc3N8aXRzIG93biBzY3JpcHQsIG5vdCBwb29sZWQsIG5vdCBkYXRhLWRyaXZlbnxzcGF3bmVkIG9uY2U7IGEgZ2VuZXJhbCBzeXN0ZW0gd291bGQgYmUgb3Zlci1lbmdpbmVlcmluZ3wKfFBsYXllciwgbWVudXN8bm90IHBvb2xlZHxjcmVhdGVkIGEgZmV3IHRpbWVzIHBlciBnYW1lLCBzbyB0aGVyZSdzIG5vdGhpbmcgdG8gZ2FpbnwKfFBsYXllcnxgQ2hhcmFjdGVyQm9keTJEYCBldmVuIHRob3VnaCBpdCdzICJleHBlbnNpdmUifHRoZXJlJ3Mgb25seSBvbmU7IG9wdGltaXplIHdoYXQgeW91IGhhdmUgbWFueSBvZnw="></div>
+		</div>
+	</div>
+</div>
+	</div>
+</div>

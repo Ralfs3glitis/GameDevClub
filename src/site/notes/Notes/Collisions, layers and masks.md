@@ -12,6 +12,6 @@ Godot dzinējā sadursmju (collision) sistēma balstās uz diviem galvenajiem j�
 #### Maska (Mask)
 - **Maska (Mask): "Ko es redzu / ar ko es saduros?"** Nosaka, kurus slāņus šis objekts aktīvi meklē un pret kuriem tas atsitīsies.
 
-![Pasted image 20260929112506.png\|676](/img/user/Attachments/Pasted%20image%2020260929112506.png)
+![Pasted image 20260929112506.png\|676](/img/user/Attachments/Images/Pasted%20image%2020260929112506.png)
 
 Ja objekta A **Maska** sakrīt ar objekta B **Slāni**, notiks sadursme. Fizikas objektu gadījumā (kā `CharacterBody`), pietiek ar to, ka **vismaz viens** no objektiem *redz* otru.

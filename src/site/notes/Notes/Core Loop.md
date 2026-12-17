@@ -51,6 +51,6 @@ Tas ir baudāmu darību cikls, kuru spēlētājs atkārtoti pilda, to var darīt
 - Iegūt jaunas spējas / uzlabot savu tēlu
 - Doties grūtākā misijā
 
-![Pasted image 20260917150735.png](/img/user/Attachments/Pasted%20image%2020260917150735.png)
+![Pasted image 20260917150735.png](/img/user/Attachments/Images/Pasted%20image%2020260917150735.png)
 
 Parasti ciklā ir kāda sarežģīta darbība, atalgojums par to, kuru iztērējot, iegūstam mazu variāciju atkal pildot darbību un turpinot ciklu. 

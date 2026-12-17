@@ -12,7 +12,7 @@
 
 > Aseprite ir populārs 2D pixelart grafikas rediģēšanas lietojumprogrammatūra.
 > Tajā var veidot animācijas izmantojot dažādus pikseļu krāsošanas rīkus, pikseļu atlasīšanu, slāņus un rāmjus.
-> ![Pasted image 20261013145645.png](/img/user/Attachments/Pasted%20image%2020261013145645.png)
+> ![Pasted image 20261013145645.png](/img/user/Attachments/Images/Pasted%20image%2020261013145645.png)
 
 ## Noderīgas taustiņu kombinācijas
 - `Shift + N` - izveido jaunu slāni
